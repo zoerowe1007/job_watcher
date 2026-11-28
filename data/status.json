@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-28T16:54:22Z",
+  "run_time": "2026-11-28T21:52:36Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 12,
-  "open": 13891,
-  "new_today": 3,
-  "removed_today": 171,
+  "open": 13889,
+  "new_today": 5,
+  "removed_today": 175,
   "sources": [
     {
       "name": "fidelity",
@@ -14,7 +14,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 953
+      "count": 952
     },
     {
       "name": "capitalone",
@@ -29,7 +29,7 @@
     {
       "name": "att",
       "ok": true,
-      "count": 1132
+      "count": 1134
     },
     {
       "name": "mckesson",
@@ -64,7 +64,7 @@
     {
       "name": "wellsfargo",
       "ok": true,
-      "count": 1307
+      "count": 1304
     },
     {
       "name": "texasinstruments",
