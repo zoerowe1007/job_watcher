@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-28T21:52:36Z",
+  "run_time": "2026-11-29T01:29:28Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 12,
-  "open": 13889,
-  "new_today": 5,
-  "removed_today": 175,
+  "days_with_success": 13,
+  "open": 13890,
+  "new_today": 1,
+  "removed_today": 0,
   "sources": [
     {
       "name": "fidelity",
@@ -34,7 +34,7 @@
     {
       "name": "mckesson",
       "ok": true,
-      "count": 693
+      "count": 694
     },
     {
       "name": "tyson",
