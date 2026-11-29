@@ -1347,17 +1347,17 @@
   {
    "name": "fidelity",
    "ok": true,
-   "count": 848
+   "count": 846
   },
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 952
+   "count": 943
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2053
+   "count": 2054
   },
   {
    "name": "toyota",
@@ -1367,7 +1367,7 @@
   {
    "name": "att",
    "ok": true,
-   "count": 1024
+   "count": 1027
   },
   {
    "name": "mckesson",
@@ -1402,17 +1402,17 @@
   {
    "name": "wellsfargo",
    "ok": true,
-   "count": 1258
+   "count": 1240
   },
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 922
+   "count": 919
   },
   {
    "name": "southwest",
    "ok": true,
-   "count": 20
+   "count": 18
   },
   {
    "name": "tenet",
@@ -1437,7 +1437,7 @@
   {
    "name": "usaa",
    "ok": true,
-   "count": 184
+   "count": 183
   },
   {
    "name": "libertymutual",

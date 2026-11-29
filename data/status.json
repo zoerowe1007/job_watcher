@@ -1,25 +1,25 @@
 {
-  "run_time": "2026-11-29T16:57:21Z",
+  "run_time": "2026-11-29T21:55:47Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 13,
-  "open": 13722,
-  "new_today": 4,
-  "removed_today": 172,
+  "open": 13691,
+  "new_today": 9,
+  "removed_today": 214,
   "sources": [
     {
       "name": "fidelity",
       "ok": true,
-      "count": 848
+      "count": 846
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 952
+      "count": 943
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2053
+      "count": 2054
     },
     {
       "name": "toyota",
@@ -29,7 +29,7 @@
     {
       "name": "att",
       "ok": true,
-      "count": 1024
+      "count": 1027
     },
     {
       "name": "mckesson",
@@ -64,17 +64,17 @@
     {
       "name": "wellsfargo",
       "ok": true,
-      "count": 1258
+      "count": 1240
     },
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 922
+      "count": 919
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 20
+      "count": 18
     },
     {
       "name": "tenet",
@@ -99,7 +99,7 @@
     {
       "name": "usaa",
       "ok": true,
-      "count": 184
+      "count": 183
     },
     {
       "name": "libertymutual",
