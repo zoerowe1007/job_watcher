@@ -1362,22 +1362,22 @@
   {
    "name": "toyota",
    "ok": true,
-   "count": 126
+   "count": 125
   },
   {
    "name": "att",
    "ok": true,
-   "count": 1134
+   "count": 1024
   },
   {
    "name": "mckesson",
    "ok": true,
-   "count": 694
+   "count": 693
   },
   {
    "name": "tyson",
    "ok": true,
-   "count": 696
+   "count": 694
   },
   {
    "name": "jbhunt",
@@ -1392,7 +1392,7 @@
   {
    "name": "pg",
    "ok": true,
-   "count": 870
+   "count": 869
   },
   {
    "name": "kimberlyclark",
@@ -1402,12 +1402,12 @@
   {
    "name": "wellsfargo",
    "ok": true,
-   "count": 1304
+   "count": 1258
   },
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 927
+   "count": 922
   },
   {
    "name": "southwest",
@@ -1432,12 +1432,12 @@
   {
    "name": "gmfinancial",
    "ok": true,
-   "count": 117
+   "count": 116
   },
   {
    "name": "usaa",
    "ok": true,
-   "count": 185
+   "count": 184
   },
   {
    "name": "libertymutual",
