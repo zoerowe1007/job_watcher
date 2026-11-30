@@ -1,60 +1,60 @@
 {
-  "run_time": "2026-11-30T02:06:14Z",
+  "run_time": "2026-11-30T21:27:31Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 14,
-  "open": 13674,
-  "new_today": 4,
-  "removed_today": 23,
+  "open": 13377,
+  "new_today": 368,
+  "removed_today": 807,
   "sources": [
     {
       "name": "fidelity",
       "ok": true,
-      "count": 846
+      "count": 841
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 938
+      "count": 914
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2052
+      "count": 2026
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 125
+      "count": 124
     },
     {
       "name": "att",
       "ok": true,
-      "count": 1027
+      "count": 1042
     },
     {
       "name": "mckesson",
       "ok": true,
-      "count": 690
+      "count": 674
     },
     {
       "name": "tyson",
       "ok": true,
-      "count": 694
+      "count": 634
     },
     {
       "name": "jbhunt",
       "ok": true,
-      "count": 405
+      "count": 402
     },
     {
       "name": "georges",
       "ok": true,
-      "count": 121
+      "count": 119
     },
     {
       "name": "pg",
       "ok": true,
-      "count": 869
+      "count": 865
     },
     {
       "name": "kimberlyclark",
@@ -64,27 +64,27 @@
     {
       "name": "wellsfargo",
       "ok": true,
-      "count": 1237
+      "count": 1113
     },
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 913
+      "count": 889
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 18
+      "count": 20
     },
     {
       "name": "tenet",
       "ok": true,
-      "count": 2451
+      "count": 2425
     },
     {
       "name": "sabre",
       "ok": true,
-      "count": 88
+      "count": 87
     },
     {
       "name": "7eleven",
@@ -94,12 +94,12 @@
     {
       "name": "gmfinancial",
       "ok": true,
-      "count": 116
+      "count": 114
     },
     {
       "name": "usaa",
       "ok": true,
-      "count": 184
+      "count": 179
     },
     {
       "name": "libertymutual",
@@ -109,12 +109,12 @@
     {
       "name": "cinemark",
       "ok": true,
-      "count": 642
+      "count": 649
     },
     {
       "name": "texascapital",
       "ok": true,
-      "count": 108
+      "count": 110
     }
   ]
 }
