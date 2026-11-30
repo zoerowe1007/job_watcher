@@ -135,6 +135,7 @@
       var list = this.all(), i = list.indexOf(id);
       if (i === -1) list.push(id); else list.splice(i, 1);
       try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) { /* storage blocked */ }
+      if (JW.play) JW.play.onStar(id, i === -1);   // points and the weekly goal (assets/play-calc.js)
       return i === -1;
     }
   };
@@ -155,8 +156,11 @@
     var link = r.url ? '<a href="' + JW.esc(r.url) + '" target="_blank" rel="noopener">' + JW.esc(r.title || r.source_id) + '</a>'
       : JW.esc(r.title || r.source_id);
     var apply = opts.apply && r.url ? '<a class="btn" href="' + JW.esc(r.url) + '" target="_blank" rel="noopener">Apply</a>' : '';
+    var did = opts.applied && JW.play && JW.play.isApplied(r.posting_id);
+    var applied = opts.applied ? '<button type="button" class="btn ghost applied-btn" data-id="' + JW.esc(r.posting_id) + '" data-title="' + JW.esc(r.title || r.source_id) + '" data-employer="' +
+      JW.esc(r.employer || '') + '" data-location="' + JW.esc(r.location || '') + '" data-url="' + JW.esc(r.url || '') + '" aria-pressed="' + !!did + '">' + (did ? '✓ Applied' : 'Mark applied') + '</button>' : '';
     return '<li>' + star + '<div class="main"><div class="title">' + link + '</div><div class="meta">' + meta +
-      (extra.length ? '<br>' + extra.join(' · ') : '') + '</div></div>' + apply + '</li>';
+      (extra.length ? '<br>' + extra.join(' · ') : '') + '</div></div>' + apply + applied + '</li>';
   };
 
   /* ---------- service worker ---------- */

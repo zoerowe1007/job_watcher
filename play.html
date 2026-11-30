@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-theme="frost">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play · Job Watcher</title>
+<meta name="description" content="A weekly shortlist goal, an applied tracker and a daily pick from the newest postings.">
+<meta name="theme-color" content="#1f6f9a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="play">
+<header class="nav">
+  <nav aria-label="Main">
+    <ul class="left">
+      <li><a class="link" href="index.html">Today</a></li>
+      <li><a class="link" href="browse.html">Browse</a></li>
+      <li><a class="link" href="market.html">Market</a></li>
+      <li><a class="link" href="play.html" aria-current="page">Play</a></li>
+    </ul>
+    <a class="brand" href="index.html">Job Watcher</a>
+    <ul class="right">
+      <li><a class="link" href="index.html#help">Help</a></li>
+      <li><a class="link" href="data/history.csv">Data</a></li>
+      <li><a class="link" href="https://github.com/zoerowe1007/job_watcher">Code</a></li>
+    </ul>
+  </nav>
+</header>
+<div id="village" aria-label="Village menu"></div>
+<div id="banner" class="banner" role="status" hidden></div>
+<section class="intro">
+  <div>
+    <p class="eyebrow">Play</p>
+    <h1>Make job hunting a game.</h1>
+    <p class="lede">Set a weekly goal, log your applications and check one fresh posting a day. Every step earns points.</p>
+  </div>
+  <aside class="statcard" id="keystat" data-game="1" aria-label="Your points"><span class="k-label">Your points</span><span class="k-num">0</span><span class="k-sub">&nbsp;</span></aside>
+</section>
+<main id="content">
+
+<h2 id="games">Your week</h2>
+<div class="card goalbox" id="goal"></div>
+
+<h2 id="pick-h">Today’s pick</h2>
+<p class="hint-line" id="pick-note"></p>
+<div class="card pickcard" id="pick"></div>
+
+<h2 id="applied-h">Applied</h2>
+<div class="card" id="applied"></div>
+</main>
+<footer>Updated every day by GitHub Actions. Your goal, applications and points are saved in this browser only.
+<a href="https://github.com/zoerowe1007/job_watcher">Source code and data</a></footer>
+<script src="assets/common.js"></script>
+<script src="assets/village-config.js"></script>
+<script src="assets/game-config.js"></script>
+<script src="assets/game.js"></script>
+<script src="assets/village.js"></script>
+<script src="assets/guide.js"></script>
+<script src="assets/play-calc.js"></script>
+<script>
+(function () {
+  var P = JW.play, G = window.Game, $ = function (id) { return document.getElementById(id); }, rows = [];
+  function site() { return P.site(); }
+
+  function ring(g) {
+    var r = 58, c = 2 * Math.PI * r;
+    return '<svg class="ring" viewBox="0 0 150 150" role="img" aria-label="' + g.count + ' of ' + g.target + ' shortlisted this week"><circle class="track" cx="75" cy="75" r="' + r + '"/>' +
+      '<circle class="fill" cx="75" cy="75" r="' + r + '" transform="rotate(-90 75 75)" stroke-dasharray="' + c.toFixed(1) + '" stroke-dashoffset="' + (c * (1 - g.pct / 100)).toFixed(1) + '"/>' +
+      '<text x="75" y="82" font-size="34">' + g.count + '/' + g.target + '</text></svg>';
+  }
+  function drawGoal() {
+    var s = site(), g = P.goalProgress(s.starLog, G.today(), s.goal.target), left = Math.max(0, g.target - g.count);
+    $('goal').innerHTML = ring(g) + '<div><p style="margin:0 0 8px;font-size:1.1rem"><b>' + (g.done ? 'Goal reached this week! +20 points' : 'Shortlist ' + JW.plural(left, 'more posting') + ' this week') + '</b></p>' +
+      '<p class="small" style="margin:0 0 10px">Week of ' + g.week + '. Starring a posting on Browse counts. A new week starts every Monday.</p>' +
+      '<div class="controls"><div><label for="target">Weekly goal</label><select id="target">' + [3, 5, 10, 20].map(function (n) { return '<option' + (n === s.goal.target ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></div></div>' +
+      '<p style="margin:10px 0 0"><a class="btn" href="' + JW.browseHref({ scope: 'role' }) + '">Find postings to star</a></p></div>';
+  }
+  $('goal').addEventListener('change', function (e) { if (e.target.id !== 'target') return; site().goal.target = +e.target.value; G.change(); drawGoal(); });
+
+  function drawApplied() {
+    var s = site(), st = P.appliedStats(s.applied, G.today());
+    $('applied').innerHTML = '<div class="applied-stats"><span><b>' + st.total + '</b> total</span><span><b>' + st.week + '</b> this week</span><span><b>' + st.streak + '</b> day streak</span></div>' +
+      (s.applied.length ? '<ul class="posts">' + s.applied.slice().reverse().slice(0, 12).map(function (a) {
+        return '<li><div class="main"><div class="title">' + (a.url ? '<a href="' + JW.esc(a.url) + '" target="_blank" rel="noopener">' + JW.esc(a.title) + '</a>' : JW.esc(a.title)) + '</div><div class="meta">' + JW.esc(a.employer) + (a.location ? ' · ' + JW.esc(a.location) : '') + ' · applied ' + a.date + '</div></div>' +
+          '<button type="button" class="btn ghost applied-btn" aria-pressed="true" data-id="' + JW.esc(a.id) + '" data-title="' + JW.esc(a.title) + '" data-employer="' + JW.esc(a.employer) + '" data-location="' + JW.esc(a.location) + '" data-url="' + JW.esc(a.url) + '">✓ Applied</button></li>';
+      }).join('') + '</ul>' : '<p class="empty">Nothing yet. Press “Mark applied” on a posting after you apply, here or on Browse. +10 points for each new one.</p>');
+  }
+  window.addEventListener('applied:change', function () { setTimeout(drawApplied, 0); });
+
+  function drawPick() {
+    var r = P.todaysPick(rows);
+    if (!r) { $('pick-note').textContent = ''; $('pick').innerHTML = '<p class="empty">No new postings yet. A pick appears once the tool has seen some.</p>'; return; }
+    var done = site().pick.checked[G.today()];
+    $('pick-note').textContent = (r.in_role ? 'A new posting in my role.' : 'A new posting.') + ' Open it for +5 points' + (done ? ' (already earned today).' : '.');
+    $('pick').innerHTML = '<ul class="posts">' + JW.postingItem(r, { star: true, apply: true, applied: true, showFirstSeen: true, today: r.last_seen }) + '</ul>';
+  }
+  $('pick').addEventListener('click', function (e) {
+    var a = e.target.closest('a.btn'), star = e.target.closest('.star'), r = P.todaysPick(rows);
+    if (a && r) { P.pickChecked(r.posting_id); drawPick(); }
+    if (star) {
+      var on = JW.shortlist.toggle(star.getAttribute('data-id')); star.setAttribute('aria-pressed', on); star.textContent = on ? '★' : '☆'; drawGoal();
+    }
+  });
+
+  drawGoal(); drawApplied();
+  JW.loadData().then(function (d) { rows = d.history || d.rows || d; drawPick(); }).catch(JW.showError);
+})();
+</script>
+</body>
+</html>

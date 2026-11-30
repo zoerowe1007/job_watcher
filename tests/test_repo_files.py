@@ -27,9 +27,9 @@ def test_candidates_file_parses():
 
 
 def test_site_files_exist_and_share_navigation():
-    for page in ("index.html", "browse.html", "market.html"):
+    for page in ("index.html", "browse.html", "market.html", "play.html"):
         html = (ROOT / page).read_text()
-        for link in ('href="index.html"', 'href="browse.html"', 'href="market.html"',
+        for link in ('href="index.html"', 'href="browse.html"', 'href="market.html"', 'href="play.html"',
                      'assets/style.css', 'manifest.webmanifest'):
             assert link in html, f"{page} lacks {link}"
         assert 'aria-current="page"' in html
@@ -45,11 +45,12 @@ def test_site_files_exist_and_share_navigation():
 def test_every_village_house_points_at_a_real_element():
     cfg = (ROOT / "assets" / "village-config.js").read_text(encoding="utf-8")
     houses = re.findall(r"page: '([\w.]+)',\s*id: '([\w-]+)'", cfg)
-    assert len(houses) == 5
+    assert len(houses) == 6
     for page, target in houses:
         html = (ROOT / page).read_text(encoding="utf-8")
         # Market headings are numbered by market.html's own script (h1 ... h6)
         assert f'id="{target}"' in html or (page == "market.html" and '<h2 id="h\' + n' in html), f"{page} has no #{target}"
-    for page in ("index.html", "browse.html", "market.html"):
+    for page in ("index.html", "browse.html", "market.html", "play.html"):
         html = (ROOT / page).read_text(encoding="utf-8")
         assert 'id="village"' in html and "assets/village.js" in html and "assets/village-config.js" in html
+        assert "assets/game.js" in html and "assets/game-config.js" in html and "assets/play-calc.js" in html

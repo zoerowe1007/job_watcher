@@ -155,23 +155,53 @@
     return g;
   }
 
+  function aurora() {
+    return '<g class="unlock u3"><defs><linearGradient id="aur" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7fe3b0"/><stop offset=".5" stop-color="#78c6ff"/><stop offset="1" stop-color="#f3a6d9"/></linearGradient></defs>' +
+      '<path class="aur1" fill-opacity=".38" d="M0 118C200 84 380 150 600 108S1000 82 1200 122V152C1000 122 800 168 600 138S200 124 0 164Z" fill="url(#aur)"/>' +
+      '<path class="aur2" fill-opacity=".3" d="M0 96C220 130 420 70 640 100S1000 128 1200 92V112C1000 146 800 90 640 120S220 150 0 118Z" fill="url(#aur)"/></g>';
+  }
+  function sleigh() {
+    return '<g class="unlock u4"><g class="sleigh"><path d="M-70 -3Q-40 9 -8 2" fill="none" stroke="' + C.gold + '" stroke-width="2.4" stroke-dasharray="1.5 6" stroke-linecap="round"/>' +
+      '<path d="M-6 10H44q10 0 10-10" fill="none" stroke="' + C.rim + '" stroke-width="2.8" stroke-linecap="round"/><path d="M0 7L2 -5Q20 -3 31 -5L46 -17L42 7Z" fill="' + C.coral + '" stroke="#fff" stroke-width="1.2"/>' +
+      '<rect x="7" y="-14" width="10" height="9" rx="1" fill="' + C.gold + '"/><rect x="19" y="-12" width="9" height="7" rx="1" fill="' + C.pink + '"/><path d="M12 -14v9M7 -9.500h10" stroke="#fff" stroke-width="1.400"/></g></g>';
+  }
+  function fireworks() {
+    var spots = [[330, 128, C.coral], [720, 108, C.gold], [960, 136, C.pink]], g = '<g class="unlock u6">', k, j, a, cx, cy;
+    spots.forEach(function (sp, n) {
+      cx = sp[0]; cy = sp[1]; g += '<g class="burst" style="animation-delay:' + (n * 1.1) + 's">';
+      for (j = 0; j < 12; j++) { a = j * Math.PI / 6; g += '<path d="M' + (cx + 7 * Math.cos(a)).toFixed(1) + ' ' + (cy + 7 * Math.sin(a)).toFixed(1) + 'L' + (cx + 24 * Math.cos(a)).toFixed(1) + ' ' + (cy + 24 * Math.sin(a)).toFixed(1) + '" stroke="' + (j % 2 ? sp[2] : '#fff') + '" stroke-width="2.6" stroke-linecap="round"/>'; }
+      g += '<circle cx="' + cx + '" cy="' + cy + '" r="3" fill="' + sp[2] + '"/></g>';
+    });
+    return g + '</g>';
+  }
+  function treeLights(x, b, h) {
+    var g = '<g class="unlock u2">', k, y, px, cols = ['#fff', C.win, C.pink, C.coral];
+    for (k = 0; k < 16; k++) {
+      y = b - h * (0.14 + 0.72 * k / 15); px = x + Math.sin(k * 2.1) * h * 0.2 * (1 - (b - y) / h * 0.8);
+      g += '<circle class="bulb" cx="' + px.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="7" fill="' + cols[k % 4] + '" opacity=".4" style="animation-delay:' + (k * 0.17).toFixed(2) + 's"/><circle cx="' + px.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="2.2" fill="' + cols[k % 4] + '"/>';
+    }
+    return g + '</g>';
+  }
+
   function buildSvg() {
-    var s = '<svg class="v-svg" viewBox="0 ' + Y0 + ' ' + W + ' ' + H + '" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">', i;
-    s += '<circle cx="150" cy="128" r="34" fill="' + C.glow + '" opacity=".3"/><circle cx="150" cy="128" r="19" fill="#fff8e0" stroke="' + C.edge + '" stroke-width="1.2"/>' +
-      '<circle cx="144" cy="123" r="3.6" fill="#f1e3bd"/><circle cx="157" cy="133" r="2.6" fill="#f1e3bd"/><circle cx="153" cy="120" r="1.8" fill="#f1e3bd"/>';
+    var s = '<svg class="v-svg" viewBox="0 ' + Y0 + ' ' + W + ' ' + H + '" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">', i, hs = cfg.houses, mid = function (k) { return (hs[k].x + hs[k + 1].x) / 2; };
+    s += '<circle cx="110" cy="128" r="34" fill="' + C.glow + '" opacity=".3"/><circle cx="110" cy="128" r="19" fill="#fff8e0" stroke="' + C.edge + '" stroke-width="1.2"/>' +
+      '<circle cx="104" cy="123" r="3.6" fill="#f1e3bd"/><circle cx="117" cy="133" r="2.6" fill="#f1e3bd"/><circle cx="113" cy="120" r="1.8" fill="#f1e3bd"/>';
     for (i = 0; i < 11; i++) s += sparkle(260 + rnd(i + 90) * 900, 96 + rnd(i + 120) * 60, 3.4 + rnd(i + 5) * 3, 'twinkle', (rnd(i) * 4).toFixed(1));
+    s += aurora() + fireworks() + sleigh();
     s += '<path d="M0 215C140 168 290 196 440 178S740 128 900 176S1110 164 1200 215V320H0Z" fill="var(--hill-far)"/>';
     for (i = 0; i < 14; i++) s += pine(30 + i * 88 + rnd(i) * 40, 205 + 14 * rnd(i + 9) + (i % 3) * 4, 40 + rnd(i + 5) * 16, 3, C.farPine).replace('<g>', '<g opacity=".7">');
     s += '<path d="M0 240C210 196 390 244 610 222S1010 198 1200 240V320H0Z" fill="var(--hill-mid)"/>';
     s += '<path d="M0 268C300 250 520 282 760 266S1110 258 1200 268V320H0Z" fill="var(--ground)"/>';
-    s += pine(58, 276, 112, 4, C.tealDark) + pine(128, 272, 72, 3, C.teal) + pine(1058, 272, 76, 3, C.tealDark) + bigTree(1128, 276, 150);
-    s += pine(1180, 280, 96, 3, C.teal) + pine(20, 284, 84, 3, C.teal);
-    s += lamp(470, 284, 0.4) + lamp(880, 284, 1.2) + fence(655, 288, 8) + snowman(318, 288) + snowman(1044, 291).replace(/^<g>/, '<g transform="translate(1044 291) scale(.8) translate(-1044 -291)">');
-    cfg.houses.forEach(function (h, k) { s += house(k, h); });
-    for (i = 0; i < cfg.houses.length - 1; i++) s += lights(cfg.houses[i], cfg.houses[i + 1]);
-    cfg.houses.forEach(function (h) { if (h.style !== 'tall') s += cane(h.x - 22, h.base + 1) + cane(h.x + 18, h.base + 1); });
-    s += gift(1078, 284, 18, 14, C.coral, '#fff') + gift(1098, 286, 14, 11, C.pink, C.bow) + gift(1152, 285, 20, 16, C.cream, C.coral) + gift(1134, 288, 12, 9, C.teal, '#fff');
-    s += person(372, 290, C.coral, C.cream) + person(520, 288, C.gold, C.maroon) + person(600, 297, C.pink, C.teal) + person(745, 287, C.teal, C.coral) + person(1012, 289, C.coral, C.cream) + person(1074, 291, C.maroon, C.pink);
+    s += pine(58, 276, 112, 4, C.tealDark) + pine(112, 270, 70, 3, C.teal) + pine(1066, 272, 72, 3, C.tealDark) + bigTree(1130, 276, 150) + treeLights(1130, 276, 150);
+    s += pine(1184, 280, 96, 3, C.teal) + pine(18, 284, 84, 3, C.teal);
+    s += snowman(mid(0), 288) + lamp(mid(1) - 4, 284, 0.4) + fence(mid(3) - 26, 288, 5) + lamp(mid(4) - 8, 284, 1.2);
+    hs.forEach(function (h, k) { s += house(k, h); });
+    for (i = 0; i < hs.length - 1; i++) s += lights(hs[i], hs[i + 1]);
+    hs.forEach(function (h) { if (h.style !== 'tall') s += cane(h.x - 22, h.base + 1) + cane(h.x + 18, h.base + 1); });
+    s += gift(1100, 285, 18, 14, C.coral, '#fff') + gift(1120, 287, 14, 11, C.pink, C.bow) + gift(1152, 286, 20, 16, C.cream, C.coral) + gift(1138, 290, 12, 9, C.teal, '#fff');
+    s += snowman(1068, 291).replace(/^<g>/, '<g transform="translate(1068 291) scale(.75) translate(-1068 -291)">');
+    s += person(mid(2), 290, C.coral, C.cream) + person(mid(3) + 22, 288, C.teal, C.coral) + person(1108, 291, C.maroon, C.pink) + person(mid(0) + 24, 291, C.gold, C.maroon);
     return s + '</svg>';
   }
 
@@ -198,7 +228,7 @@
   mount.className = 'village';
   mount.innerHTML = '<div class="v-scroll"><div class="v-stage"><div class="v-snow" aria-hidden="true">' + flakes + '</div>' + buildSvg() +
     '<div class="v-idle" aria-hidden="true">' + skierSvg(JACKETS[0][0], JACKETS[0][1]) + '</div>' +
-    '<p class="v-hint"><span class="hd">Click a house and skiers take you there</span><span class="hm">Swipe sideways, tap a house</span></p>' + houses + '</div></div><div class="visually-hidden" role="status" id="v-live"></div>';
+    houses + '</div></div><p class="v-hint"><span class="hd">Click a house and skiers take you there</span><span class="hm">Swipe sideways, tap a house</span></p><div class="visually-hidden" role="status" id="v-live"></div>';
   var scroller = mount.querySelector('.v-scroll');
   scroller.scrollLeft = (scroller.scrollWidth - scroller.clientWidth) / 2;
 
@@ -208,6 +238,14 @@
     btn.addEventListener('mouseenter', on); btn.addEventListener('mouseleave', off); btn.addEventListener('focus', on); btn.addEventListener('blur', off);
     btn.addEventListener('click', function () { go(+btn.getAttribute('data-i'), btn); });
   });
+
+  function stamp(i) { if (window.Game) window.Game.stamp(i); }
+  function applyUnlocks() {
+    var n = window.Game ? window.Game.get().stamps.length : 0;
+    [[2, 'has2'], [3, 'has3'], [4, 'has4'], [6, 'has6']].forEach(function (u) { mount.classList.toggle(u[1], n >= u[0]); });
+  }
+  applyUnlocks();
+  window.addEventListener('game:update', applyUnlocks);
 
   /* ---------- the snow button ---------- */
   var snowBtn = document.createElement('button');
@@ -219,20 +257,39 @@
   function snowStart() {
     var cv = document.createElement('canvas'), ctx = cv.getContext('2d'), dpr = Math.min(2, window.devicePixelRatio || 1), w = 0, h = 0, fl = [], k;
     cv.className = 'v-snowfall'; cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv);
-    var st = { on: true, pile: 0 };
+    var st = { on: true, pile: 0, pops: [], lastGift: performance.now() };
     function size() { w = window.innerWidth; h = window.innerHeight; cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
     function flake(y) { return { x: Math.random() * w, y: y, r: 1.6 + Math.random() * 3.6, vy: 0.7 + Math.random() * 1.6, ph: Math.random() * 6.28, sw: 0.3 + Math.random() * 0.9 }; }
     size(); window.addEventListener('resize', size);
+    function onHit(e) {
+      var j, f, r, hit = 0, pts = 0;
+      for (j = fl.length - 1; j >= 0; j--) {
+        f = fl[j]; r = Math.max(f.r + 10, 16);
+        if ((f.x - e.clientX) * (f.x - e.clientX) + (f.y - e.clientY) * (f.y - e.clientY) <= r * r) {
+          pts += f.gift ? 5 : 1; hit++; st.pops.push({ x: f.x, y: f.y, t: 0, txt: '+' + (f.gift ? 5 : 1) }); fl.splice(j, 1);
+          if (st.on && !f.gift) fl.push(flake(-8));
+        }
+      }
+      if (hit && window.Game) window.Game.catchFlakes(hit, pts);
+    }
+    document.addEventListener('pointerdown', onHit, true);
     var n = reduce ? 50 : clamp(Math.round(w * h / 6000), 100, 280), slow = reduce ? 0.4 : 1;
     for (k = 0; k < n; k++) fl.push(flake(-Math.random() * h));
     function draw() {
       ctx.clearRect(0, 0, w, h);
-      var j, f;
+      var j, f, now = performance.now();
+      if (st.on && !reduce && now - st.lastGift > 12000) { st.lastGift = now; fl.push({ x: 40 + Math.random() * (w - 80), y: -14, r: 9, vy: 1.5, ph: 0, sw: 0.5, gift: true }); }
       for (j = fl.length - 1; j >= 0; j--) {
         f = fl[j]; f.y += f.vy * slow; f.ph += 0.02; f.x += Math.sin(f.ph) * f.sw * slow;
         if (f.y > h + 6) { if (st.on) { fl[j] = flake(-8); continue; } fl.splice(j, 1); continue; }
+        if (f.gift) { ctx.fillStyle = C.coral; ctx.fillRect(f.x - 8, f.y - 8, 16, 16); ctx.fillStyle = '#fff'; ctx.fillRect(f.x - 1.5, f.y - 8, 3, 16); ctx.fillRect(f.x - 8, f.y - 1.5, 16, 3); ctx.strokeStyle = C.edge; ctx.strokeRect(f.x - 8, f.y - 8, 16, 16); continue; }
         ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832); ctx.fillStyle = 'rgba(255,255,255,.96)'; ctx.fill();
         ctx.lineWidth = 1; ctx.strokeStyle = C.edge; ctx.globalAlpha = 0.7; ctx.stroke(); ctx.globalAlpha = 1;
+      }
+      for (j = st.pops.length - 1; j >= 0; j--) {
+        var p = st.pops[j]; p.t += 1; p.y -= 0.8;
+        if (p.t > 42) { st.pops.splice(j, 1); continue; }
+        ctx.globalAlpha = 1 - p.t / 42; ctx.fillStyle = C.bow; ctx.font = '800 15px system-ui, sans-serif'; ctx.fillText(p.txt, p.x + 6, p.y); ctx.globalAlpha = 1;
       }
       if (st.on) st.pile = Math.min(16, st.pile + 0.02); else st.pile = Math.max(0, st.pile - 0.18);
       if (st.pile > 0.3) {
@@ -240,10 +297,11 @@
         for (j = 0; j <= w; j += 10) ctx.lineTo(j, h - st.pile - Math.sin(j * 0.035) * st.pile * 0.22 - Math.sin(j * 0.11) * st.pile * 0.1);
         ctx.lineTo(w, h); ctx.closePath(); ctx.fillStyle = '#fff'; ctx.fill(); ctx.strokeStyle = C.edge; ctx.globalAlpha = 0.8; ctx.stroke(); ctx.globalAlpha = 1;
       }
-      if (!st.on && !fl.length && st.pile <= 0.3) { window.removeEventListener('resize', size); if (cv.parentNode) cv.parentNode.removeChild(cv); if (snow === st) snow = null; return; }
+      if (!st.on && !fl.length && !st.pops.length && st.pile <= 0.3) { window.removeEventListener('resize', size); document.removeEventListener('pointerdown', onHit, true); if (cv.parentNode) cv.parentNode.removeChild(cv); if (snow === st) snow = null; return; }
       st.raf = requestAnimationFrame(draw);
     }
     st.raf = requestAnimationFrame(draw);
+    st.flakes = fl;
     return st;
   }
   snowBtn.addEventListener('click', function () {
@@ -359,7 +417,7 @@
     live('Skiing to ' + h.label);
     if (samePage(h) && !target) return;
     if (reduce) {
-      if (target) { jump(target); } else { location.href = page(h) + '#' + h.id; }
+      if (target) { jump(target); stamp(i); } else { location.href = page(h) + '#' + h.id; try { sessionStorage.setItem('village-stamp', String(i)); } catch (e) { /* ignore */ } }
       return;
     }
     if (target) {
@@ -367,7 +425,7 @@
       run({
         start: start, follow: true, burst: true,
         getEnd: function () { var b = target.getBoundingClientRect(); return { x: clamp(b.left + 30 + window.pageXOffset, 60, window.innerWidth - 150), y: b.top + window.pageYOffset }; },
-        onArrive: function () { flash(target); },
+        onArrive: function () { flash(target); stamp(i); },
         done: function () {
           setTimeout(function () {
             var b = target.getBoundingClientRect();
@@ -393,6 +451,7 @@
     try { info = raw ? JSON.parse(raw) : null; } catch (e) { info = null; }
     var target = hash ? document.getElementById(hash) : null;
     if (!hash) return;
+    try { var vs = sessionStorage.getItem('village-stamp'); sessionStorage.removeItem('village-stamp'); if (vs !== null && cfg.houses[+vs]) stamp(+vs); } catch (e) { /* ignore */ }
     if (!info || Date.now() - info.t > 15000 || !cfg.houses[info.i] || reduce) {
       var tries0 = 0, wait0 = setInterval(function () {
         target = document.getElementById(hash);
@@ -416,7 +475,7 @@
       run({
         start: start, follow: true, burst: true,
         getEnd: function () { var b = target.getBoundingClientRect(); return { x: clamp(b.left + 30 + window.pageXOffset, 60, window.innerWidth - 150), y: b.top + window.pageYOffset }; },
-        onArrive: function () { flash(target); }
+        onArrive: function () { flash(target); stamp(info.i); }
       });
     }, 100);
   }
@@ -435,5 +494,5 @@
 
   keystat();
   if (document.readyState === 'complete') arrive(); else window.addEventListener('load', arrive);
-  window.VillageDebug = { go: function (i) { go(i, mount.querySelectorAll('.house')[i]); } };
+  window.VillageDebug = { snow: function () { return snow; }, go: function (i) { go(i, mount.querySelectorAll('.house')[i]); } };
 })();

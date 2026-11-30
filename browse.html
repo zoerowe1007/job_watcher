@@ -18,6 +18,7 @@
       <li><a class="link" href="index.html">Today</a></li>
       <li><a class="link" href="browse.html" aria-current="page">Browse</a></li>
       <li><a class="link" href="market.html">Market</a></li>
+      <li><a class="link" href="play.html">Play</a></li>
     </ul>
     <a class="brand" href="index.html">Job Watcher</a>
     <ul class="right">
@@ -69,7 +70,10 @@
 <a href="https://github.com/zoerowe1007/job_watcher">Source code and data</a></footer>
 <script src="assets/common.js"></script>
 <script src="assets/village-config.js"></script>
+<script src="assets/game-config.js"></script>
+<script src="assets/game.js"></script>
 <script src="assets/village.js"></script>
+<script src="assets/play-calc.js"></script>
 <script src="assets/guide.js"></script>
 <script>
 (function () {
@@ -116,7 +120,7 @@
     }
     $('star-count').textContent = JW.shortlist.all().length;
     var html = rows.slice(0, state.shown).map(function (r) {
-      return JW.postingItem(r, { star: true, apply: true, showDays: r.status === 'open', showFirstSeen: true, today: today });
+      return JW.postingItem(r, { star: true, apply: true, applied: true, showDays: r.status === 'open', showFirstSeen: true, today: today });
     }).join('');
     if (rows.length > state.shown) html += '<li><button class="btn ghost" type="button" id="more">Show more</button></li>';
     $('results').innerHTML = html || '<li class="empty">' + (state.starred ? 'Nothing on your shortlist yet. Click a star to add a posting.' : 'No postings match these filters.') + '</li>';

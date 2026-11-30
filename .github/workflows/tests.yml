@@ -21,3 +21,5 @@ jobs:
           node-version: "20"
       - name: Check that the Market page's JavaScript agrees with the Python reference
         run: node tests/market_check.mjs
+      - name: Check the game rules
+        run: node tests/play_check.mjs

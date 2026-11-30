@@ -137,8 +137,11 @@ is not part of the daily pipeline.
 | `index.html` | Today page: last run, source status, counts, new and removed postings |
 | `browse.html` | Browse page: filters, search, sort, apply links, starred shortlist |
 | `market.html` | Market page: six sections computed in the browser from `history.csv` |
+| `play.html` | Play page: a weekly shortlist goal with a progress ring, an applied tracker and a daily pick from the newest postings |
 | `assets/style.css`, `assets/common.js`, `assets/charts.js`, `assets/market-calc.js` | Shared look, helpers, SVG charts, Market calculations |
 | `assets/village.js`, `assets/village-config.js` | The winter village at the top of each page (blue and green colorway): houses that act as shortcuts, decorations, the "Let it snow" button, and the skiers that ski down the page to the place a house names |
+| `assets/game.js`, `assets/game-config.js` | The progress bar under the village: stamps for visiting houses, a daily streak, points and levels, badges. All saved in the browser (`localStorage`), nothing is sent anywhere |
+| `assets/play-calc.js` | Rules for the weekly goal, the applied list and the daily pick (tested by `tests/play_check.mjs`) |
 | `assets/guide.js` | Plain-language labels: glossary, the data-flow strip, what "my role" means, links between pages |
 | `manifest.webmanifest`, `sw.js`, `assets/icons/` | Make the site installable and usable offline |
 
