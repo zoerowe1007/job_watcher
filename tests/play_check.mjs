@@ -4,7 +4,8 @@ import { createRequire } from 'node:module';
 import assert from 'node:assert/strict';
 
 const require = createRequire(import.meta.url);
-globalThis.document = { addEventListener() {} };           // play-calc.js listens for clicks; there is no page here
+globalThis.document = { addEventListener() {} };
+if (typeof globalThis.navigator === 'undefined') globalThis.navigator = {};   // older Node (CI) has no navigator; common.js checks it           // play-calc.js listens for clicks; there is no page here
 const JW = require('../assets/common.js');
 globalThis.JW = JW;
 require('../assets/game.js');
