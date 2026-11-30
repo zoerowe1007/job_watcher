@@ -26,18 +26,9 @@
 </header>
 <div id="banner" class="banner" role="status" hidden></div>
 <section class="hero"><div class="hero-inner"><h1>Browse</h1>
-<p class="sub">Find open postings, narrow them down and keep a shortlist.</p></div></section>
+<p class="sub">Find a posting and keep a shortlist.</p></div></section>
 <main id="content">
-<div class="explain">
-  <h2>How to use this page</h2>
-  <p>Each line is one open posting from an employer's careers site. Start with <strong>My role</strong> (analyst roles in finance and data) or switch to <strong>All postings</strong>, then narrow it down:</p>
-  <ul>
-    <li><strong>Employer, Location, Days open:</strong> the lists show how many postings each choice has. "Days open" counts from the day the tool first saw the posting; a "+" means it was already open when tracking began.</li>
-    <li><strong>Search titles</strong> looks for words in the job title, for example "credit analyst".</li>
-    <li><strong>☆ Star</strong> a posting to add it to your shortlist, then press <em>Show shortlist only</em>. Stars stay in this browser; removed postings on your shortlist are marked.</li>
-    <li><strong>Apply</strong> opens the posting on the employer's own site.</li>
-  </ul>
-</div>
+<p class="hint-line">Open postings. Star ☆ to shortlist; "Apply" opens the employer's own page; a + after the days means it was already open when tracking began.</p>
 <div class="controls">
   <div>
     <label id="scope-label">Show</label>
@@ -63,8 +54,6 @@
 
 <div class="resultbar"><span id="count" aria-live="polite"></span><span id="note"></span></div>
 <div class="card"><ul class="posts" id="results"><li class="empty">Loading…</li></ul></div>
-<div id="glossary" style="margin-top:28px"></div>
-<div id="next"></div>
 </main>
 <footer>Updated every day by GitHub Actions from public employer job boards.
 <a href="https://github.com/zoerowe1007/job_watcher">Source code and data</a></footer>
@@ -156,8 +145,6 @@
     refreshFilters();
     if (h.employer) { $('employer').value = h.employer; refreshFilters(); }
     draw();
-    $('glossary').innerHTML = JW.guide.glossary();
-    $('next').innerHTML = JW.guide.next([['index.html', '← Today: what changed'], ['market.html', 'Market: the big picture →']]);
   }).catch(JW.showError);
 })();
 </script>
