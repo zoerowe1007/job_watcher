@@ -5,31 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Browse · Job Watcher</title>
 <meta name="description" content="Open postings you can filter, search, sort and shortlist.">
-<meta name="theme-color" content="#8a2459">
+<meta name="theme-color" content="#b8434f">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-page="browse">
 <header class="nav">
-  <div class="nav-inner">
+  <nav aria-label="Main">
+    <ul class="left">
+      <li><a class="link" href="index.html">Today</a></li>
+      <li><a class="link" href="browse.html" aria-current="page">Browse</a></li>
+      <li><a class="link" href="market.html">Market</a></li>
+    </ul>
     <a class="brand" href="index.html">Job Watcher</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a class="link" href="index.html">Today<small>what changed</small></a></li>
-        <li><a class="link" href="browse.html" aria-current="page">Browse<small>find a posting</small></a></li>
-        <li><a class="link" href="market.html">Market<small>the big picture</small></a></li>
-      </ul>
-    </nav>
-  </div>
+    <ul class="right">
+      <li><a class="link" href="index.html#help">Help</a></li>
+      <li><a class="link" href="data/history.csv">Data</a></li>
+      <li><a class="link" href="https://github.com/zoerowe1007/job_watcher">Code</a></li>
+    </ul>
+  </nav>
 </header>
+<div id="village" aria-label="Village menu"></div>
 <div id="banner" class="banner" role="status" hidden></div>
-<section class="hero"><div class="hero-inner"><h1>Browse</h1>
-<p class="sub">Find a posting and keep a shortlist.</p></div></section>
+<section class="intro">
+  <div>
+    <p class="eyebrow">Find a job</p>
+    <h1>Search the open postings.</h1>
+    <p class="lede">Filter by employer or place, and keep a shortlist.</p>
+  </div>
+  <aside class="statcard" id="keystat" aria-label="Key number"><span class="k-label">New today</span><span class="k-num">–</span><span class="k-sub">&nbsp;</span></aside>
+</section>
 <main id="content">
 <p class="hint-line">Open postings. Star ☆ to shortlist; "Apply" opens the employer's own page; a + after the days means it was already open when tracking began.</p>
-<div class="controls">
+<div class="controls" id="finder">
   <div>
     <label id="scope-label">Show</label>
     <div class="switch" role="group" aria-labelledby="scope-label">
@@ -58,6 +68,8 @@
 <footer>Updated every day by GitHub Actions from public employer job boards.
 <a href="https://github.com/zoerowe1007/job_watcher">Source code and data</a></footer>
 <script src="assets/common.js"></script>
+<script src="assets/village-config.js"></script>
+<script src="assets/village.js"></script>
 <script src="assets/guide.js"></script>
 <script>
 (function () {

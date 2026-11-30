@@ -5,28 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Today · Job Watcher</title>
 <meta name="description" content="The latest run: source status, counts, and the postings that are new or gone.">
-<meta name="theme-color" content="#8a2459">
+<meta name="theme-color" content="#b8434f">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-page="index">
 <header class="nav">
-  <div class="nav-inner">
+  <nav aria-label="Main">
+    <ul class="left">
+      <li><a class="link" href="index.html" aria-current="page">Today</a></li>
+      <li><a class="link" href="browse.html">Browse</a></li>
+      <li><a class="link" href="market.html">Market</a></li>
+    </ul>
     <a class="brand" href="index.html">Job Watcher</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a class="link" href="index.html" aria-current="page">Today<small>what changed</small></a></li>
-        <li><a class="link" href="browse.html">Browse<small>find a posting</small></a></li>
-        <li><a class="link" href="market.html">Market<small>the big picture</small></a></li>
-      </ul>
-    </nav>
-  </div>
+    <ul class="right">
+      <li><a class="link" href="index.html#help">Help</a></li>
+      <li><a class="link" href="data/history.csv">Data</a></li>
+      <li><a class="link" href="https://github.com/zoerowe1007/job_watcher">Code</a></li>
+    </ul>
+  </nav>
 </header>
+<div id="village" aria-label="Village menu"></div>
 <div id="banner" class="banner" role="status" hidden></div>
-<section class="hero"><div class="hero-inner"><h1>Today</h1>
-<p class="sub">What changed on employer job boards in the latest check.</p></div></section>
+<section class="intro">
+  <div>
+    <p class="eyebrow">Today’s check</p>
+    <h1>New jobs, found daily.</h1>
+    <p class="lede">What appeared and disappeared on employer job boards since the last run.</p>
+  </div>
+  <aside class="statcard" id="keystat" aria-label="Key number"><span class="k-label">Open postings</span><span class="k-num">–</span><span class="k-sub">&nbsp;</span></aside>
+</section>
 <main id="content">
 
 <div class="card explain summary" id="summary" role="status"><span id="runline">Loading the latest run…</span></div>
@@ -37,7 +47,7 @@
 <p class="hint-line" id="new-note"></p>
 <div class="card"><ul class="posts" id="new-list"></ul></div>
 
-<h2>Employers</h2>
+<h2 id="employers-h">Employers</h2>
 <div class="card" style="overflow-x:auto"><table id="sources"><thead><tr><th>Employer</th><th class="num" title="Jobs the board lists right now">Open</th><th class="num" title="First seen in the latest run">New</th><th class="num" title="No longer listed in the latest run">Removed</th></tr></thead><tbody></tbody></table></div>
 
 <details class="card helpbox" id="removed-wrap"><summary id="removed-h">Removed postings</summary><ul class="posts" id="removed-list" style="margin-top:12px"></ul></details>
@@ -47,6 +57,8 @@
 <footer>Updated every day by GitHub Actions from public employer job boards.
 <a href="https://github.com/zoerowe1007/job_watcher">Source code and data</a></footer>
 <script src="assets/common.js"></script>
+<script src="assets/village-config.js"></script>
+<script src="assets/village.js"></script>
 <script src="assets/guide.js"></script>
 <script>
 (function () {

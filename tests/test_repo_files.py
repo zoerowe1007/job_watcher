@@ -1,4 +1,5 @@
 """The configuration and site files are in place and consistent."""
+import re
 import json
 from pathlib import Path
 
@@ -39,3 +40,16 @@ def test_site_files_exist_and_share_navigation():
     for icon in manifest["icons"]:
         assert (ROOT / icon["src"]).exists()
     assert "fetch" in (ROOT / "sw.js").read_text()
+
+
+def test_every_village_house_points_at_a_real_element():
+    cfg = (ROOT / "assets" / "village-config.js").read_text(encoding="utf-8")
+    houses = re.findall(r"page: '([\w.]+)',\s*id: '([\w-]+)'", cfg)
+    assert len(houses) == 5
+    for page, target in houses:
+        html = (ROOT / page).read_text(encoding="utf-8")
+        # Market headings are numbered by market.html's own script (h1 ... h6)
+        assert f'id="{target}"' in html or (page == "market.html" and '<h2 id="h\' + n' in html), f"{page} has no #{target}"
+    for page in ("index.html", "browse.html", "market.html"):
+        html = (ROOT / page).read_text(encoding="utf-8")
+        assert 'id="village"' in html and "assets/village.js" in html and "assets/village-config.js" in html
