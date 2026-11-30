@@ -1454,5 +1454,117 @@
    "ok": true,
    "count": 108
   }
+ ],
+ "2026-11-30": [
+  {
+   "name": "fidelity",
+   "ok": true,
+   "count": 846
+  },
+  {
+   "name": "jpmorgan",
+   "ok": true,
+   "count": 938
+  },
+  {
+   "name": "capitalone",
+   "ok": true,
+   "count": 2052
+  },
+  {
+   "name": "toyota",
+   "ok": true,
+   "count": 125
+  },
+  {
+   "name": "att",
+   "ok": true,
+   "count": 1027
+  },
+  {
+   "name": "mckesson",
+   "ok": true,
+   "count": 690
+  },
+  {
+   "name": "tyson",
+   "ok": true,
+   "count": 694
+  },
+  {
+   "name": "jbhunt",
+   "ok": true,
+   "count": 405
+  },
+  {
+   "name": "georges",
+   "ok": true,
+   "count": 121
+  },
+  {
+   "name": "pg",
+   "ok": true,
+   "count": 869
+  },
+  {
+   "name": "kimberlyclark",
+   "ok": true,
+   "count": 135
+  },
+  {
+   "name": "wellsfargo",
+   "ok": true,
+   "count": 1237
+  },
+  {
+   "name": "texasinstruments",
+   "ok": true,
+   "count": 913
+  },
+  {
+   "name": "southwest",
+   "ok": true,
+   "count": 18
+  },
+  {
+   "name": "tenet",
+   "ok": true,
+   "count": 2451
+  },
+  {
+   "name": "sabre",
+   "ok": true,
+   "count": 88
+  },
+  {
+   "name": "7eleven",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "gmfinancial",
+   "ok": true,
+   "count": 116
+  },
+  {
+   "name": "usaa",
+   "ok": true,
+   "count": 184
+  },
+  {
+   "name": "libertymutual",
+   "ok": true,
+   "count": 13
+  },
+  {
+   "name": "cinemark",
+   "ok": true,
+   "count": 642
+  },
+  {
+   "name": "texascapital",
+   "ok": true,
+   "count": 108
+  }
  ]
 }
