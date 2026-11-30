@@ -1,12 +1,19 @@
 /* Job Watcher village: the five houses and where their skiers go.
    page = which page the target is on, id = the element the skiers stop at. */
 window.VILLAGE_CONFIG = {
+  /* frost colorway (blues and greens) so this site is easy to tell apart from Data Tracker */
+  palette: {
+    coral: '#2a9d8f', pink: '#9fd0e8', blush: '#d9eef7', cream: '#f1fbf7', maroon: '#1f3d5c', rim: '#14293f',
+    teal: '#2f7d5b', tealDark: '#1f5f4a', door: '#2c5b7a', farPine: '#8dbfb0', shutter: '#2a9d8f', bow: '#2a8fc0', berry: '#f2b84b',
+    ice: '#eef8fc', edge: '#8cc3d8', glow: '#e6f6ff', trunk: '#5b4638',
+    jackets: [['#2a9d8f', '#f1fbf7'], ['#1f6f9a', '#9fd0e8'], ['#f2b84b', '#1f3d5c']]
+  },
   houses: [
-    { label: 'New jobs',      page: 'index.html',  id: 'new-h',       x: 215, base: 268, style: 'gable',  wall: '#f3a6a6' },
-    { label: 'Employers',     page: 'index.html',  id: 'employers-h', x: 405, base: 270, style: 'tall',   wall: '#fbeede' },
-    { label: 'Find a job',    page: 'browse.html', id: 'finder',      x: 595, base: 268, style: 'chalet', wall: '#e2655a' },
-    { label: 'Hiring pace',   page: 'market.html', id: 'h1',          x: 790, base: 270, style: 'gable',  wall: '#fbeede' },
-    { label: 'How long open', page: 'market.html', id: 'h4',          x: 965, base: 268, style: 'tall',   wall: '#f3a6a6' }
+    { label: 'New jobs',      page: 'index.html',  id: 'new-h',       x: 215, base: 268, style: 'gable',  wall: '#9fd0e8' },
+    { label: 'Employers',     page: 'index.html',  id: 'employers-h', x: 405, base: 270, style: 'tall',   wall: '#f1fbf7' },
+    { label: 'Find a job',    page: 'browse.html', id: 'finder',      x: 595, base: 268, style: 'chalet', wall: '#3aa08f' },
+    { label: 'Hiring pace',   page: 'market.html', id: 'h1',          x: 790, base: 270, style: 'gable',  wall: '#f1fbf7' },
+    { label: 'How long open', page: 'market.html', id: 'h4',          x: 965, base: 268, style: 'tall',   wall: '#bfe3f2' }
   ],
   keystat: {
     index:  function (s) { return { label: 'Open postings', num: s.open.toLocaleString('en-US'), sub: 'at ' + s.sources.length + ' employers' }; },

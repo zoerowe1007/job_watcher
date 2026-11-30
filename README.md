@@ -138,7 +138,7 @@ is not part of the daily pipeline.
 | `browse.html` | Browse page: filters, search, sort, apply links, starred shortlist |
 | `market.html` | Market page: six sections computed in the browser from `history.csv` |
 | `assets/style.css`, `assets/common.js`, `assets/charts.js`, `assets/market-calc.js` | Shared look, helpers, SVG charts, Market calculations |
-| `assets/village.js`, `assets/village-config.js` | The winter village at the top of each page: houses that act as shortcuts, and the skiers that ski down the page to the place a house names |
+| `assets/village.js`, `assets/village-config.js` | The winter village at the top of each page (blue and green colorway): houses that act as shortcuts, decorations, the "Let it snow" button, and the skiers that ski down the page to the place a house names |
 | `assets/guide.js` | Plain-language labels: glossary, the data-flow strip, what "my role" means, links between pages |
 | `manifest.webmanifest`, `sw.js`, `assets/icons/` | Make the site installable and usable offline |
 
