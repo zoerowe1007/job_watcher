@@ -1,50 +1,50 @@
 {
-  "run_time": "2026-11-30T21:27:31Z",
+  "run_time": "2026-12-01T05:03:19Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 14,
-  "open": 13377,
-  "new_today": 368,
-  "removed_today": 807,
+  "days_with_success": 15,
+  "open": 13350,
+  "new_today": 107,
+  "removed_today": 178,
   "sources": [
     {
       "name": "fidelity",
       "ok": true,
-      "count": 841
+      "count": 840
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 914
+      "count": 907
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2026
+      "count": 2020
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 124
+      "count": 127
     },
     {
       "name": "att",
       "ok": true,
-      "count": 1042
+      "count": 1052
     },
     {
       "name": "mckesson",
       "ok": true,
-      "count": 674
+      "count": 672
     },
     {
       "name": "tyson",
       "ok": true,
-      "count": 634
+      "count": 620
     },
     {
       "name": "jbhunt",
       "ok": true,
-      "count": 402
+      "count": 407
     },
     {
       "name": "georges",
@@ -54,17 +54,17 @@
     {
       "name": "pg",
       "ok": true,
-      "count": 865
+      "count": 862
     },
     {
       "name": "kimberlyclark",
       "ok": true,
-      "count": 135
+      "count": 134
     },
     {
       "name": "wellsfargo",
       "ok": true,
-      "count": 1113
+      "count": 1103
     },
     {
       "name": "texasinstruments",
@@ -74,17 +74,17 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 20
+      "count": 22
     },
     {
       "name": "tenet",
       "ok": true,
-      "count": 2425
+      "count": 2416
     },
     {
       "name": "sabre",
       "ok": true,
-      "count": 87
+      "count": 88
     },
     {
       "name": "7eleven",
@@ -99,7 +99,7 @@
     {
       "name": "usaa",
       "ok": true,
-      "count": 179
+      "count": 185
     },
     {
       "name": "libertymutual",
@@ -109,7 +109,7 @@
     {
       "name": "cinemark",
       "ok": true,
-      "count": 649
+      "count": 648
     },
     {
       "name": "texascapital",
