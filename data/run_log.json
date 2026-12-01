@@ -1571,37 +1571,37 @@
   {
    "name": "fidelity",
    "ok": true,
-   "count": 840
+   "count": 834
   },
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 907
+   "count": 908
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2020
+   "count": 2024
   },
   {
    "name": "toyota",
    "ok": true,
-   "count": 127
+   "count": 125
   },
   {
    "name": "att",
    "ok": true,
-   "count": 1052
+   "count": 1057
   },
   {
    "name": "mckesson",
    "ok": true,
-   "count": 672
+   "count": 671
   },
   {
    "name": "tyson",
    "ok": true,
-   "count": 620
+   "count": 582
   },
   {
    "name": "jbhunt",
@@ -1611,42 +1611,42 @@
   {
    "name": "georges",
    "ok": true,
-   "count": 119
+   "count": 120
   },
   {
    "name": "pg",
    "ok": true,
-   "count": 862
+   "count": 864
   },
   {
    "name": "kimberlyclark",
    "ok": true,
-   "count": 134
+   "count": 131
   },
   {
    "name": "wellsfargo",
    "ok": true,
-   "count": 1103
+   "count": 1074
   },
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 889
+   "count": 887
   },
   {
    "name": "southwest",
    "ok": true,
-   "count": 22
+   "count": 28
   },
   {
    "name": "tenet",
    "ok": true,
-   "count": 2416
+   "count": 2415
   },
   {
    "name": "sabre",
    "ok": true,
-   "count": 88
+   "count": 90
   },
   {
    "name": "7eleven",
@@ -1661,7 +1661,7 @@
   {
    "name": "usaa",
    "ok": true,
-   "count": 185
+   "count": 177
   },
   {
    "name": "libertymutual",
