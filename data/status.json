@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-02T05:48:55Z",
+  "run_time": "2026-12-02T12:40:34Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 16,
-  "open": 13241,
-  "new_today": 46,
-  "removed_today": 104,
+  "open": 13242,
+  "new_today": 49,
+  "removed_today": 106,
   "sources": [
     {
       "name": "fidelity",
@@ -15,7 +15,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 917
+      "count": 926
     },
     {
       "name": "capitalone",
@@ -25,8 +25,9 @@
     },
     {
       "name": "toyota",
-      "ok": true,
-      "count": 133
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
     },
     {
       "name": "att",
