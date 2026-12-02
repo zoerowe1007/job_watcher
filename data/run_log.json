@@ -1689,7 +1689,7 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 926
+   "count": 922
   },
   {
    "name": "capitalone",
@@ -1699,9 +1699,8 @@
   },
   {
    "name": "toyota",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+   "ok": true,
+   "count": 128
   },
   {
    "name": "att",
@@ -1758,13 +1757,14 @@
   },
   {
    "name": "southwest",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
   },
   {
    "name": "tenet",
    "ok": true,
-   "count": 2366
+   "count": 2358
   },
   {
    "name": "sabre",
@@ -1781,7 +1781,7 @@
   {
    "name": "gmfinancial",
    "ok": true,
-   "count": 113
+   "count": 114
   },
   {
    "name": "usaa",
@@ -1803,9 +1803,8 @@
   },
   {
    "name": "texascapital",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs"
+   "ok": true,
+   "count": 111
   }
  ]
 }
