@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-02T16:19:47Z",
+  "run_time": "2026-12-03T10:16:44Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 16,
-  "open": 13234,
-  "new_today": 75,
-  "removed_today": 142,
+  "days_with_success": 17,
+  "open": 13200,
+  "new_today": 28,
+  "removed_today": 70,
   "sources": [
     {
       "name": "fidelity",
@@ -15,7 +15,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 922
+      "count": 921
     },
     {
       "name": "capitalone",
@@ -26,7 +26,7 @@
     {
       "name": "toyota",
       "ok": true,
-      "count": 128
+      "count": 131
     },
     {
       "name": "att",
@@ -79,7 +79,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 879
+      "count": 878
     },
     {
       "name": "southwest",
@@ -90,13 +90,12 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 2358
+      "count": 2321
     },
     {
       "name": "sabre",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
+      "ok": true,
+      "count": 93
     },
     {
       "name": "7eleven",
@@ -107,7 +106,7 @@
     {
       "name": "gmfinancial",
       "ok": true,
-      "count": 114
+      "count": 113
     },
     {
       "name": "usaa",
@@ -129,8 +128,9 @@
     },
     {
       "name": "texascapital",
-      "ok": true,
-      "count": 111
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs"
     }
   ]
 }
