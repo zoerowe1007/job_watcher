@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-04T17:01:28Z",
+  "run_time": "2026-12-04T22:10:21Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 18,
-  "open": 13145,
-  "new_today": 61,
-  "removed_today": 89,
+  "open": 13122,
+  "new_today": 37,
+  "removed_today": 85,
   "sources": [
     {
       "name": "fidelity",
@@ -15,7 +15,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 919
+      "count": 920
     },
     {
       "name": "capitalone",
@@ -25,8 +25,9 @@
     },
     {
       "name": "toyota",
-      "ok": true,
-      "count": 129
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
     },
     {
       "name": "att",
@@ -79,17 +80,18 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 875
+      "count": 876
     },
     {
       "name": "southwest",
-      "ok": true,
-      "count": 32
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
     },
     {
       "name": "tenet",
       "ok": true,
-      "count": 2276
+      "count": 2254
     },
     {
       "name": "sabre",
@@ -116,9 +118,8 @@
     },
     {
       "name": "libertymutual",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+      "ok": true,
+      "count": 13
     },
     {
       "name": "cinemark",
@@ -128,8 +129,9 @@
     },
     {
       "name": "texascapital",
-      "ok": true,
-      "count": 109
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs"
     }
   ]
 }

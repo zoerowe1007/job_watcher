@@ -1947,7 +1947,7 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 919
+   "count": 920
   },
   {
    "name": "capitalone",
@@ -1957,8 +1957,9 @@
   },
   {
    "name": "toyota",
-   "ok": true,
-   "count": 129
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
   },
   {
    "name": "att",
@@ -2011,17 +2012,18 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 875
+   "count": 876
   },
   {
    "name": "southwest",
-   "ok": true,
-   "count": 32
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
   },
   {
    "name": "tenet",
    "ok": true,
-   "count": 2276
+   "count": 2254
   },
   {
    "name": "sabre",
@@ -2048,9 +2050,8 @@
   },
   {
    "name": "libertymutual",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+   "ok": true,
+   "count": 13
   },
   {
    "name": "cinemark",
@@ -2060,8 +2061,9 @@
   },
   {
    "name": "texascapital",
-   "ok": true,
-   "count": 109
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs"
   }
  ]
 }
