@@ -2076,18 +2076,18 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 915
+   "count": 913
   },
   {
    "name": "capitalone",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs"
+   "ok": true,
+   "count": 2037
   },
   {
    "name": "toyota",
-   "ok": true,
-   "count": 126
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
   },
   {
    "name": "att",
@@ -2128,7 +2128,7 @@
   {
    "name": "kimberlyclark",
    "ok": true,
-   "count": 132
+   "count": 134
   },
   {
    "name": "wellsfargo",
@@ -2154,8 +2154,9 @@
   },
   {
    "name": "sabre",
-   "ok": true,
-   "count": 93
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
   },
   {
    "name": "7eleven",
@@ -2187,9 +2188,8 @@
   },
   {
    "name": "texascapital",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs"
+   "ok": true,
+   "count": 109
   }
  ]
 }
