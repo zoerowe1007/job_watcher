@@ -2065,5 +2065,131 @@
    "count": 0,
    "error": "HttpError: HTTP 429 from https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs"
   }
+ ],
+ "2026-12-05": [
+  {
+   "name": "fidelity",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs"
+  },
+  {
+   "name": "jpmorgan",
+   "ok": true,
+   "count": 915
+  },
+  {
+   "name": "capitalone",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs"
+  },
+  {
+   "name": "toyota",
+   "ok": true,
+   "count": 126
+  },
+  {
+   "name": "att",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://att.wd1.myworkdayjobs.com/wday/cxs/att/ATTGeneral/jobs"
+  },
+  {
+   "name": "mckesson",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/External_Careers/jobs"
+  },
+  {
+   "name": "tyson",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs"
+  },
+  {
+   "name": "jbhunt",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
+  },
+  {
+   "name": "georges",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
+  },
+  {
+   "name": "pg",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs"
+  },
+  {
+   "name": "kimberlyclark",
+   "ok": true,
+   "count": 132
+  },
+  {
+   "name": "wellsfargo",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs"
+  },
+  {
+   "name": "texasinstruments",
+   "ok": true,
+   "count": 876
+  },
+  {
+   "name": "southwest",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
+  },
+  {
+   "name": "tenet",
+   "ok": true,
+   "count": 2249
+  },
+  {
+   "name": "sabre",
+   "ok": true,
+   "count": 93
+  },
+  {
+   "name": "7eleven",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "gmfinancial",
+   "ok": true,
+   "count": 111
+  },
+  {
+   "name": "usaa",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://usaa.wd1.myworkdayjobs.com/wday/cxs/usaa/USAAJOBSWD/jobs"
+  },
+  {
+   "name": "libertymutual",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+  },
+  {
+   "name": "cinemark",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://cinemark.wd1.myworkdayjobs.com/wday/cxs/cinemark/cinemark/jobs"
+  },
+  {
+   "name": "texascapital",
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs"
+  }
  ]
 }
