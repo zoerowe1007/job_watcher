@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-06T17:11:27Z",
+  "run_time": "2026-12-06T22:03:37Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 20,
-  "open": 13145,
-  "new_today": 2,
-  "removed_today": 4,
+  "open": 13123,
+  "new_today": 56,
+  "removed_today": 87,
   "sources": [
     {
       "name": "fidelity",
@@ -15,12 +15,12 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 913
+      "count": 909
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2039
+      "count": 2034
     },
     {
       "name": "toyota",
@@ -47,15 +47,13 @@
     },
     {
       "name": "jbhunt",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
+      "ok": true,
+      "count": 406
     },
     {
       "name": "georges",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
+      "ok": true,
+      "count": 121
     },
     {
       "name": "pg",
@@ -65,9 +63,8 @@
     },
     {
       "name": "kimberlyclark",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
+      "ok": true,
+      "count": 131
     },
     {
       "name": "wellsfargo",
@@ -82,9 +79,8 @@
     },
     {
       "name": "southwest",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
+      "ok": true,
+      "count": 19
     },
     {
       "name": "tenet",
@@ -93,15 +89,13 @@
     },
     {
       "name": "sabre",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
+      "ok": true,
+      "count": 93
     },
     {
       "name": "7eleven",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+      "ok": true,
+      "count": 2
     },
     {
       "name": "gmfinancial",
@@ -116,9 +110,8 @@
     },
     {
       "name": "libertymutual",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+      "ok": true,
+      "count": 13
     },
     {
       "name": "cinemark",
