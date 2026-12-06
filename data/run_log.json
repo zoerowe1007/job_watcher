@@ -2198,7 +2198,7 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 914
+   "count": 913
   },
   {
    "name": "capitalone",
@@ -2208,7 +2208,7 @@
   {
    "name": "toyota",
    "ok": true,
-   "count": 115
+   "count": 114
   },
   {
    "name": "att",
@@ -2261,12 +2261,13 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 876
+   "count": 875
   },
   {
    "name": "southwest",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
   },
   {
    "name": "tenet",
