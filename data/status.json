@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-06T22:03:37Z",
+  "run_time": "2026-12-07T01:58:30Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 20,
-  "open": 13123,
-  "new_today": 56,
-  "removed_today": 87,
+  "days_with_success": 21,
+  "open": 13122,
+  "new_today": 1,
+  "removed_today": 3,
   "sources": [
     {
       "name": "fidelity",
@@ -15,7 +15,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 909
+      "count": 908
     },
     {
       "name": "capitalone",
@@ -47,13 +47,15 @@
     },
     {
       "name": "jbhunt",
-      "ok": true,
-      "count": 406
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
     },
     {
       "name": "georges",
-      "ok": true,
-      "count": 121
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
     },
     {
       "name": "pg",
@@ -63,8 +65,9 @@
     },
     {
       "name": "kimberlyclark",
-      "ok": true,
-      "count": 131
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
     },
     {
       "name": "wellsfargo",
@@ -89,13 +92,15 @@
     },
     {
       "name": "sabre",
-      "ok": true,
-      "count": 93
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
     },
     {
       "name": "7eleven",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
     },
     {
       "name": "gmfinancial",
@@ -110,8 +115,9 @@
     },
     {
       "name": "libertymutual",
-      "ok": true,
-      "count": 13
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
     },
     {
       "name": "cinemark",
