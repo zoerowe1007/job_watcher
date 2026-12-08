@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-07T21:54:56Z",
+  "run_time": "2026-12-08T03:47:23Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 21,
-  "open": 13108,
-  "new_today": 102,
-  "removed_today": 136,
+  "days_with_success": 22,
+  "open": 13093,
+  "new_today": 11,
+  "removed_today": 27,
   "sources": [
     {
       "name": "fidelity",
@@ -15,17 +15,17 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 912
+      "count": 913
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2040
+      "count": 2031
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 121
+      "count": 120
     },
     {
       "name": "att",
@@ -78,7 +78,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 872
+      "count": 874
     },
     {
       "name": "southwest",
@@ -89,7 +89,7 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 2216
+      "count": 2206
     },
     {
       "name": "sabre",
@@ -99,13 +99,14 @@
     },
     {
       "name": "7eleven",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
     },
     {
       "name": "gmfinancial",
       "ok": true,
-      "count": 113
+      "count": 115
     },
     {
       "name": "usaa",
