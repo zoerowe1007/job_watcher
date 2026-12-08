@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-08T06:51:14Z",
+  "run_time": "2026-12-08T20:29:02Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 22,
-  "open": 13091,
-  "new_today": 14,
-  "removed_today": 34,
+  "open": 13070,
+  "new_today": 84,
+  "removed_today": 141,
   "sources": [
     {
       "name": "fidelity",
@@ -15,18 +15,17 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 910
+      "count": 916
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2033
+      "count": 2044
     },
     {
       "name": "toyota",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+      "ok": true,
+      "count": 121
     },
     {
       "name": "att",
@@ -79,7 +78,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 873
+      "count": 866
     },
     {
       "name": "southwest",
@@ -90,13 +89,12 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 2205
+      "count": 2181
     },
     {
       "name": "sabre",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
+      "ok": true,
+      "count": 90
     },
     {
       "name": "7eleven",
@@ -107,7 +105,7 @@
     {
       "name": "gmfinancial",
       "ok": true,
-      "count": 115
+      "count": 113
     },
     {
       "name": "usaa",
@@ -117,8 +115,9 @@
     },
     {
       "name": "libertymutual",
-      "ok": true,
-      "count": 13
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
     },
     {
       "name": "cinemark",
@@ -129,7 +128,7 @@
     {
       "name": "texascapital",
       "ok": true,
-      "count": 112
+      "count": 110
     }
   ]
 }
