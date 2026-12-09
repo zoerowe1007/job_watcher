@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-09T00:57:34Z",
+  "run_time": "2026-12-09T04:57:39Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 23,
-  "open": 13063,
-  "new_today": 26,
-  "removed_today": 40,
+  "open": 13075,
+  "new_today": 42,
+  "removed_today": 45,
   "sources": [
     {
       "name": "fidelity",
@@ -14,13 +14,14 @@
     },
     {
       "name": "jpmorgan",
-      "ok": true,
-      "count": 913
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 302 from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder"
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2057
+      "count": 2058
     },
     {
       "name": "toyota",
@@ -82,14 +83,13 @@
     },
     {
       "name": "southwest",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
+      "ok": true,
+      "count": 31
     },
     {
       "name": "tenet",
       "ok": true,
-      "count": 2167
+      "count": 2163
     },
     {
       "name": "sabre",
@@ -99,8 +99,9 @@
     },
     {
       "name": "7eleven",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
     },
     {
       "name": "gmfinancial",
@@ -115,8 +116,9 @@
     },
     {
       "name": "libertymutual",
-      "ok": true,
-      "count": 13
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
     },
     {
       "name": "cinemark",
