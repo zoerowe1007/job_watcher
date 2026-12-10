@@ -2695,18 +2695,17 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 899
+   "count": 900
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2081
+   "count": 2084
   },
   {
    "name": "toyota",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+   "ok": true,
+   "count": 113
   },
   {
    "name": "att",
@@ -2746,9 +2745,8 @@
   },
   {
    "name": "kimberlyclark",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
+   "ok": true,
+   "count": 135
   },
   {
    "name": "wellsfargo",
@@ -2759,12 +2757,13 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 863
+   "count": 867
   },
   {
    "name": "southwest",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
   },
   {
    "name": "tenet",
