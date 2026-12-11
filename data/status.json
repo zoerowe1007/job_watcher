@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-10T08:57:34Z",
+  "run_time": "2026-12-11T01:35:17Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 24,
-  "open": 13039,
-  "new_today": 36,
-  "removed_today": 53,
+  "days_with_success": 25,
+  "open": 12974,
+  "new_today": 147,
+  "removed_today": 243,
   "sources": [
     {
       "name": "fidelity",
@@ -15,17 +15,17 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 900
+      "count": 894
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2084
+      "count": 2080
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 113
+      "count": 119
     },
     {
       "name": "att",
@@ -47,9 +47,8 @@
     },
     {
       "name": "jbhunt",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
+      "ok": true,
+      "count": 395
     },
     {
       "name": "georges",
@@ -81,20 +80,18 @@
     },
     {
       "name": "southwest",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
+      "ok": true,
+      "count": 24
     },
     {
       "name": "tenet",
       "ok": true,
-      "count": 2118
+      "count": 2079
     },
     {
       "name": "sabre",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
+      "ok": true,
+      "count": 91
     },
     {
       "name": "7eleven",
@@ -109,9 +106,8 @@
     },
     {
       "name": "usaa",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://usaa.wd1.myworkdayjobs.com/wday/cxs/usaa/USAAJOBSWD/jobs"
+      "ok": true,
+      "count": 199
     },
     {
       "name": "libertymutual",
@@ -128,7 +124,7 @@
     {
       "name": "texascapital",
       "ok": true,
-      "count": 112
+      "count": 113
     }
   ]
 }
