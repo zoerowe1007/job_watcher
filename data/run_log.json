@@ -2821,12 +2821,12 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 888
+   "count": 890
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2079
+   "count": 2078
   },
   {
    "name": "toyota",
@@ -2884,7 +2884,7 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 865
+   "count": 864
   },
   {
    "name": "southwest",
@@ -2907,7 +2907,7 @@
    "name": "7eleven",
    "ok": false,
    "count": 0,
-   "error": "RuntimeError: board returned no postings although it had some before; treated as a failure"
+   "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
   },
   {
    "name": "gmfinancial",
@@ -2922,8 +2922,9 @@
   },
   {
    "name": "libertymutual",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
   },
   {
    "name": "cinemark",
