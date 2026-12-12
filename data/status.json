@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-11T10:31:01Z",
+  "run_time": "2026-12-12T01:32:34Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 25,
-  "open": 12978,
-  "new_today": 70,
-  "removed_today": 146,
+  "days_with_success": 26,
+  "open": 12944,
+  "new_today": 56,
+  "removed_today": 95,
   "sources": [
     {
       "name": "fidelity",
@@ -14,18 +14,19 @@
     },
     {
       "name": "jpmorgan",
-      "ok": true,
-      "count": 890
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 302 from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder"
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2078
+      "count": 2080
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 109
+      "count": 112
     },
     {
       "name": "att",
@@ -78,7 +79,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 864
+      "count": 853
     },
     {
       "name": "southwest",
@@ -89,7 +90,7 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 2079
+      "count": 2049
     },
     {
       "name": "sabre",
@@ -106,7 +107,7 @@
     {
       "name": "gmfinancial",
       "ok": true,
-      "count": 112
+      "count": 111
     },
     {
       "name": "usaa",
@@ -129,7 +130,7 @@
     {
       "name": "texascapital",
       "ok": true,
-      "count": 113
+      "count": 116
     }
   ]
 }
