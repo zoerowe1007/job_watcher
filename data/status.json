@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T01:32:34Z",
+  "run_time": "2026-12-12T07:14:04Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 26,
-  "open": 12944,
-  "new_today": 56,
-  "removed_today": 95,
+  "open": 12930,
+  "new_today": 59,
+  "removed_today": 115,
   "sources": [
     {
       "name": "fidelity",
@@ -14,9 +14,8 @@
     },
     {
       "name": "jpmorgan",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 302 from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder"
+      "ok": true,
+      "count": 879
     },
     {
       "name": "capitalone",
@@ -25,8 +24,9 @@
     },
     {
       "name": "toyota",
-      "ok": true,
-      "count": 112
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
     },
     {
       "name": "att",
@@ -44,7 +44,7 @@
       "name": "tyson",
       "ok": false,
       "count": 0,
-      "error": "HttpError: HTTP 429 from https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs"
+      "error": "HttpError: response was not JSON (https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs): Expecting value: line 1 column 1 (char 0)"
     },
     {
       "name": "jbhunt",
@@ -96,13 +96,13 @@
       "name": "sabre",
       "ok": false,
       "count": 0,
-      "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
+      "error": "HttpError: response was not JSON (https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs): Expecting value: line 1 column 1 (char 0)"
     },
     {
       "name": "7eleven",
       "ok": false,
       "count": 0,
-      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+      "error": "HttpError: response was not JSON (https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs): Expecting value: line 1 column 1 (char 0)"
     },
     {
       "name": "gmfinancial",
@@ -119,7 +119,7 @@
       "name": "libertymutual",
       "ok": false,
       "count": 0,
-      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+      "error": "HttpError: response was not JSON (https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs): Expecting value: line 1 column 1 (char 0)"
     },
     {
       "name": "cinemark",
