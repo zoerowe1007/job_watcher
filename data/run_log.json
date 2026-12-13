@@ -3106,15 +3106,13 @@
   },
   {
    "name": "jbhunt",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
+   "ok": true,
+   "count": 386
   },
   {
    "name": "georges",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
+   "ok": true,
+   "count": 116
   },
   {
    "name": "pg",
@@ -3124,9 +3122,8 @@
   },
   {
    "name": "kimberlyclark",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
+   "ok": true,
+   "count": 140
   },
   {
    "name": "wellsfargo",
@@ -3175,9 +3172,8 @@
   },
   {
    "name": "libertymutual",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+   "ok": true,
+   "count": 11
   },
   {
    "name": "cinemark",

@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-13T00:09:46Z",
+  "run_time": "2026-12-13T05:42:55Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 27,
-  "open": 12916,
-  "new_today": 0,
-  "removed_today": 7,
+  "open": 12896,
+  "new_today": 64,
+  "removed_today": 97,
   "sources": [
     {
       "name": "fidelity",
@@ -47,15 +47,13 @@
     },
     {
       "name": "jbhunt",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
+      "ok": true,
+      "count": 386
     },
     {
       "name": "georges",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
+      "ok": true,
+      "count": 116
     },
     {
       "name": "pg",
@@ -65,9 +63,8 @@
     },
     {
       "name": "kimberlyclark",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
+      "ok": true,
+      "count": 140
     },
     {
       "name": "wellsfargo",
@@ -116,9 +113,8 @@
     },
     {
       "name": "libertymutual",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+      "ok": true,
+      "count": 11
     },
     {
       "name": "cinemark",
