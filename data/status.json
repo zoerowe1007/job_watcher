@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-13T08:49:29Z",
+  "run_time": "2026-12-13T23:49:45Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 27,
-  "open": 12909,
-  "new_today": 5,
-  "removed_today": 20,
+  "open": 12913,
+  "new_today": 0,
+  "removed_today": 12,
   "sources": [
     {
       "name": "fidelity",
@@ -15,12 +15,12 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 873
+      "count": 874
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2077
+      "count": 2074
     },
     {
       "name": "toyota",
@@ -83,8 +83,9 @@
     },
     {
       "name": "southwest",
-      "ok": true,
-      "count": 23
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
     },
     {
       "name": "tenet",
