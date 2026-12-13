@@ -3083,8 +3083,9 @@
   },
   {
    "name": "toyota",
-   "ok": true,
-   "count": 108
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
   },
   {
    "name": "att",
@@ -3106,13 +3107,15 @@
   },
   {
    "name": "jbhunt",
-   "ok": true,
-   "count": 386
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
   },
   {
    "name": "georges",
-   "ok": true,
-   "count": 116
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
   },
   {
    "name": "pg",
@@ -3122,8 +3125,9 @@
   },
   {
    "name": "kimberlyclark",
-   "ok": true,
-   "count": 140
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
   },
   {
    "name": "wellsfargo",
@@ -3134,13 +3138,12 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 851
+   "count": 850
   },
   {
    "name": "southwest",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
+   "ok": true,
+   "count": 23
   },
   {
    "name": "tenet",
@@ -3172,8 +3175,9 @@
   },
   {
    "name": "libertymutual",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
   },
   {
    "name": "cinemark",
