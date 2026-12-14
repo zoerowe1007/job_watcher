@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-14T05:18:53Z",
+  "run_time": "2026-12-14T09:04:25Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 28,
-  "open": 12897,
-  "new_today": 8,
-  "removed_today": 27,
+  "open": 12902,
+  "new_today": 6,
+  "removed_today": 23,
   "sources": [
     {
       "name": "fidelity",
@@ -15,17 +15,17 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 868
+      "count": 865
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2074
+      "count": 2075
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 105
+      "count": 104
     },
     {
       "name": "att",
@@ -78,12 +78,13 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 850
+      "count": 851
     },
     {
       "name": "southwest",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
     },
     {
       "name": "tenet",
@@ -115,8 +116,9 @@
     },
     {
       "name": "libertymutual",
-      "ok": true,
-      "count": 11
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
     },
     {
       "name": "cinemark",

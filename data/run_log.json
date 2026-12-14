@@ -3202,17 +3202,17 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 868
+   "count": 865
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2074
+   "count": 2075
   },
   {
    "name": "toyota",
    "ok": true,
-   "count": 105
+   "count": 104
   },
   {
    "name": "att",
@@ -3265,12 +3265,13 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 850
+   "count": 851
   },
   {
    "name": "southwest",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
   },
   {
    "name": "tenet",
@@ -3302,8 +3303,9 @@
   },
   {
    "name": "libertymutual",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
   },
   {
    "name": "cinemark",
