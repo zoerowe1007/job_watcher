@@ -3329,17 +3329,17 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 875
+   "count": 887
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2086
+   "count": 2083
   },
   {
    "name": "toyota",
    "ok": true,
-   "count": 105
+   "count": 102
   },
   {
    "name": "att",
@@ -3392,12 +3392,13 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 852
+   "count": 854
   },
   {
    "name": "southwest",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
   },
   {
    "name": "tenet",
@@ -3412,9 +3413,8 @@
   },
   {
    "name": "7eleven",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+   "ok": true,
+   "count": 2
   },
   {
    "name": "gmfinancial",
