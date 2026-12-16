@@ -3455,17 +3455,17 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 870
+   "count": 871
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2071
+   "count": 2070
   },
   {
    "name": "toyota",
    "ok": true,
-   "count": 103
+   "count": 100
   },
   {
    "name": "att",
@@ -3518,7 +3518,7 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 845
+   "count": 844
   },
   {
    "name": "southwest",
@@ -3539,8 +3539,9 @@
   },
   {
    "name": "7eleven",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
   },
   {
    "name": "gmfinancial",
@@ -3555,8 +3556,9 @@
   },
   {
    "name": "libertymutual",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
   },
   {
    "name": "cinemark",
