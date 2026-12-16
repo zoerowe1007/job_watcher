@@ -3454,18 +3454,19 @@
   },
   {
    "name": "jpmorgan",
-   "ok": true,
-   "count": 881
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 302 from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder"
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2079
+   "count": 2080
   },
   {
    "name": "toyota",
    "ok": true,
-   "count": 102
+   "count": 104
   },
   {
    "name": "att",
@@ -3518,7 +3519,7 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 845
+   "count": 842
   },
   {
    "name": "southwest",
@@ -3529,7 +3530,7 @@
   {
    "name": "tenet",
    "ok": true,
-   "count": 1950
+   "count": 1935
   },
   {
    "name": "sabre",
@@ -3546,7 +3547,7 @@
   {
    "name": "gmfinancial",
    "ok": true,
-   "count": 114
+   "count": 112
   },
   {
    "name": "usaa",
@@ -3569,7 +3570,7 @@
   {
    "name": "texascapital",
    "ok": true,
-   "count": 114
+   "count": 111
   }
  ]
 }
