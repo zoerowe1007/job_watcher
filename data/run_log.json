@@ -3455,12 +3455,12 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 871
+   "count": 873
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2070
+   "count": 2069
   },
   {
    "name": "toyota",
@@ -3539,9 +3539,8 @@
   },
   {
    "name": "7eleven",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+   "ok": true,
+   "count": 2
   },
   {
    "name": "gmfinancial",
