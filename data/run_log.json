@@ -3589,12 +3589,12 @@
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2081
+   "count": 2076
   },
   {
    "name": "toyota",
    "ok": true,
-   "count": 104
+   "count": 97
   },
   {
    "name": "att",
@@ -3616,8 +3616,9 @@
   },
   {
    "name": "jbhunt",
-   "ok": true,
-   "count": 374
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
   },
   {
    "name": "georges",
@@ -3646,7 +3647,7 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 840
+   "count": 839
   },
   {
    "name": "southwest",
@@ -3657,7 +3658,7 @@
   {
    "name": "tenet",
    "ok": true,
-   "count": 1932
+   "count": 1929
   },
   {
    "name": "sabre",
@@ -3667,9 +3668,8 @@
   },
   {
    "name": "7eleven",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+   "ok": true,
+   "count": 2
   },
   {
    "name": "gmfinancial",
