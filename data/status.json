@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-17T15:06:12Z",
+  "run_time": "2026-12-17T19:18:39Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 31,
-  "open": 12777,
-  "new_today": 18,
-  "removed_today": 43,
+  "open": 12760,
+  "new_today": 65,
+  "removed_today": 112,
   "sources": [
     {
       "name": "fidelity",
@@ -21,12 +21,12 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2076
+      "count": 2065
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 97
+      "count": 100
     },
     {
       "name": "att",
@@ -79,18 +79,17 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 839
+      "count": 840
     },
     {
       "name": "southwest",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
+      "ok": true,
+      "count": 31
     },
     {
       "name": "tenet",
       "ok": true,
-      "count": 1929
+      "count": 1916
     },
     {
       "name": "sabre",
@@ -106,7 +105,7 @@
     {
       "name": "gmfinancial",
       "ok": true,
-      "count": 113
+      "count": 116
     },
     {
       "name": "usaa",
@@ -129,7 +128,7 @@
     {
       "name": "texascapital",
       "ok": true,
-      "count": 111
+      "count": 109
     }
   ]
 }
