@@ -3717,12 +3717,12 @@
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2062
+   "count": 2042
   },
   {
    "name": "toyota",
    "ok": true,
-   "count": 94
+   "count": 96
   },
   {
    "name": "att",
@@ -3762,9 +3762,8 @@
   },
   {
    "name": "kimberlyclark",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
+   "ok": true,
+   "count": 142
   },
   {
    "name": "wellsfargo",
@@ -3775,7 +3774,7 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 821
+   "count": 800
   },
   {
    "name": "southwest",
@@ -3786,7 +3785,7 @@
   {
    "name": "tenet",
    "ok": true,
-   "count": 1906
+   "count": 1901
   },
   {
    "name": "sabre",
@@ -3796,13 +3795,14 @@
   },
   {
    "name": "7eleven",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
   },
   {
    "name": "gmfinancial",
    "ok": true,
-   "count": 115
+   "count": 116
   },
   {
    "name": "usaa",
