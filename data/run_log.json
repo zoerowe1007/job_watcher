@@ -3838,7 +3838,7 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 885
+   "count": 882
   },
   {
    "name": "capitalone",
@@ -3912,7 +3912,7 @@
   {
    "name": "tenet",
    "ok": true,
-   "count": 1889
+   "count": 1888
   },
   {
    "name": "sabre",
@@ -3939,9 +3939,8 @@
   },
   {
    "name": "libertymutual",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+   "ok": true,
+   "count": 9
   },
   {
    "name": "cinemark",
