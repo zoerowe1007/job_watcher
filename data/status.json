@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-19T14:13:33Z",
+  "run_time": "2026-12-19T18:48:18Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 33,
-  "open": 12648,
+  "open": 12647,
   "new_today": 90,
-  "removed_today": 99,
+  "removed_today": 100,
   "sources": [
     {
       "name": "fidelity",
@@ -20,7 +20,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2034
+      "count": 2033
     },
     {
       "name": "toyota",
@@ -78,7 +78,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 789
+      "count": 790
     },
     {
       "name": "southwest",
@@ -99,8 +99,9 @@
     },
     {
       "name": "7eleven",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
     },
     {
       "name": "gmfinancial",
