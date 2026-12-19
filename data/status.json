@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-18T23:49:18Z",
+  "run_time": "2026-12-19T14:13:33Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 32,
-  "open": 12647,
-  "new_today": 82,
-  "removed_today": 185,
+  "days_with_success": 33,
+  "open": 12648,
+  "new_today": 90,
+  "removed_today": 99,
   "sources": [
     {
       "name": "fidelity",
@@ -14,19 +14,18 @@
     },
     {
       "name": "jpmorgan",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 302 from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder"
+      "ok": true,
+      "count": 885
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2033
+      "count": 2034
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 100
+      "count": 98
     },
     {
       "name": "att",
@@ -90,18 +89,18 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 1890
+      "count": 1889
     },
     {
       "name": "sabre",
-      "ok": true,
-      "count": 87
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
     },
     {
       "name": "7eleven",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+      "ok": true,
+      "count": 3
     },
     {
       "name": "gmfinancial",
