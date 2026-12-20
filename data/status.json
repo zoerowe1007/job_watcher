@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-20T18:49:04Z",
+  "run_time": "2026-12-20T23:45:36Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 34,
   "open": 12634,
-  "new_today": 0,
-  "removed_today": 9,
+  "new_today": 20,
+  "removed_today": 29,
   "sources": [
     {
       "name": "fidelity",
@@ -15,18 +15,17 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 876
+      "count": 878
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2032
+      "count": 2031
     },
     {
       "name": "toyota",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+      "ok": true,
+      "count": 96
     },
     {
       "name": "att",
@@ -79,13 +78,12 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 788
+      "count": 789
     },
     {
       "name": "southwest",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
+      "ok": true,
+      "count": 27
     },
     {
       "name": "tenet",
@@ -100,9 +98,8 @@
     },
     {
       "name": "7eleven",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+      "ok": true,
+      "count": 4
     },
     {
       "name": "gmfinancial",
