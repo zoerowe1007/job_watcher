@@ -4214,17 +4214,18 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 891
+   "count": 880
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 2005
+   "count": 1998
   },
   {
    "name": "toyota",
-   "ok": true,
-   "count": 91
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
   },
   {
    "name": "att",
@@ -4277,7 +4278,7 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 781
+   "count": 780
   },
   {
    "name": "southwest",
@@ -4288,7 +4289,7 @@
   {
    "name": "tenet",
    "ok": true,
-   "count": 1867
+   "count": 1864
   },
   {
    "name": "sabre",
