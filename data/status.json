@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-22T20:32:06Z",
+  "run_time": "2026-12-23T00:38:25Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 36,
-  "open": 12532,
-  "new_today": 42,
-  "removed_today": 116,
+  "days_with_success": 37,
+  "open": 12523,
+  "new_today": 10,
+  "removed_today": 21,
   "sources": [
     {
       "name": "fidelity",
@@ -15,17 +15,17 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 879
+      "count": 880
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1985
+      "count": 1982
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 94
+      "count": 95
     },
     {
       "name": "att",
@@ -78,7 +78,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 781
+      "count": 784
     },
     {
       "name": "southwest",
@@ -89,7 +89,7 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 1846
+      "count": 1835
     },
     {
       "name": "sabre",
