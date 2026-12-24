@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-23T20:11:28Z",
+  "run_time": "2026-12-24T00:38:44Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 37,
-  "open": 12486,
-  "new_today": 50,
-  "removed_today": 108,
+  "days_with_success": 38,
+  "open": 12476,
+  "new_today": 4,
+  "removed_today": 14,
   "sources": [
     {
       "name": "fidelity",
@@ -15,12 +15,12 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 867
+      "count": 865
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1985
+      "count": 1983
     },
     {
       "name": "toyota",
@@ -89,7 +89,7 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 1816
+      "count": 1810
     },
     {
       "name": "sabre",
@@ -99,9 +99,8 @@
     },
     {
       "name": "7eleven",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+      "ok": true,
+      "count": 5
     },
     {
       "name": "gmfinancial",
@@ -129,7 +128,7 @@
     {
       "name": "texascapital",
       "ok": true,
-      "count": 99
+      "count": 98
     }
   ]
 }
