@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-24T15:43:28Z",
+  "run_time": "2026-12-24T20:14:29Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 38,
-  "open": 12461,
-  "new_today": 5,
-  "removed_today": 32,
+  "open": 12455,
+  "new_today": 6,
+  "removed_today": 39,
   "sources": [
     {
       "name": "fidelity",
@@ -21,7 +21,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1983
+      "count": 1980
     },
     {
       "name": "toyota",
@@ -90,7 +90,7 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 1808
+      "count": 1804
     },
     {
       "name": "sabre",
@@ -107,7 +107,7 @@
     {
       "name": "gmfinancial",
       "ok": true,
-      "count": 120
+      "count": 121
     },
     {
       "name": "usaa",
