@@ -4602,7 +4602,7 @@
   {
    "name": "capitalone",
    "ok": true,
-   "count": 1976
+   "count": 1975
   },
   {
    "name": "toyota",
@@ -4647,8 +4647,9 @@
   },
   {
    "name": "kimberlyclark",
-   "ok": true,
-   "count": 133
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
   },
   {
    "name": "wellsfargo",
@@ -4680,9 +4681,8 @@
   },
   {
    "name": "7eleven",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+   "ok": true,
+   "count": 5
   },
   {
    "name": "gmfinancial",
@@ -4697,9 +4697,8 @@
   },
   {
    "name": "libertymutual",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+   "ok": true,
+   "count": 9
   },
   {
    "name": "cinemark",
