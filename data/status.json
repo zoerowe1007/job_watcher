@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-25T00:32:42Z",
+  "run_time": "2026-12-25T15:44:36Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 39,
-  "open": 12480,
-  "new_today": 34,
-  "removed_today": 10,
+  "open": 12444,
+  "new_today": 46,
+  "removed_today": 60,
   "sources": [
     {
       "name": "fidelity",
@@ -21,13 +21,12 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1979
+      "count": 1976
     },
     {
       "name": "toyota",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+      "ok": true,
+      "count": 94
     },
     {
       "name": "att",
@@ -67,9 +66,8 @@
     },
     {
       "name": "kimberlyclark",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
+      "ok": true,
+      "count": 133
     },
     {
       "name": "wellsfargo",
@@ -80,12 +78,13 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 761
+      "count": 758
     },
     {
       "name": "southwest",
-      "ok": true,
-      "count": 60
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
     },
     {
       "name": "tenet",
