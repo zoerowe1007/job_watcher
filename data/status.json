@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T14:54:59Z",
+  "run_time": "2026-12-26T19:05:46Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 40,
-  "open": 12446,
-  "new_today": 6,
-  "removed_today": 6,
+  "open": 12443,
+  "new_today": 1,
+  "removed_today": 4,
   "sources": [
     {
       "name": "fidelity",
@@ -94,13 +94,15 @@
     },
     {
       "name": "sabre",
-      "ok": true,
-      "count": 90
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
     },
     {
       "name": "7eleven",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
     },
     {
       "name": "gmfinancial",
@@ -115,8 +117,9 @@
     },
     {
       "name": "libertymutual",
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
     },
     {
       "name": "cinemark",
