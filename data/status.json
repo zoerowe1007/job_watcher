@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T23:53:09Z",
+  "run_time": "2026-12-27T15:22:13Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 40,
+  "days_with_success": 41,
   "open": 12443,
-  "new_today": 1,
-  "removed_today": 4,
+  "new_today": 0,
+  "removed_today": 0,
   "sources": [
     {
       "name": "fidelity",
@@ -100,9 +100,8 @@
     },
     {
       "name": "7eleven",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+      "ok": true,
+      "count": 5
     },
     {
       "name": "gmfinancial",
