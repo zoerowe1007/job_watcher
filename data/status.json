@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-27T15:22:13Z",
+  "run_time": "2026-12-27T19:08:50Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 41,
-  "open": 12443,
+  "open": 12442,
   "new_today": 0,
-  "removed_today": 0,
+  "removed_today": 1,
   "sources": [
     {
       "name": "fidelity",
@@ -25,8 +25,9 @@
     },
     {
       "name": "toyota",
-      "ok": true,
-      "count": 92
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
     },
     {
       "name": "att",
@@ -79,7 +80,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 758
+      "count": 757
     },
     {
       "name": "southwest",
@@ -116,8 +117,9 @@
     },
     {
       "name": "libertymutual",
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
     },
     {
       "name": "cinemark",
