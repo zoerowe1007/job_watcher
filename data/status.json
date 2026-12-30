@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-30T01:27:22Z",
+  "run_time": "2026-12-30T16:07:27Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 44,
-  "open": 12344,
-  "new_today": 0,
-  "removed_today": 9,
+  "open": 12325,
+  "new_today": 10,
+  "removed_today": 39,
   "sources": [
     {
       "name": "fidelity",
@@ -15,7 +15,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 854
+      "count": 844
     },
     {
       "name": "capitalone",
@@ -24,8 +24,9 @@
     },
     {
       "name": "toyota",
-      "ok": true,
-      "count": 90
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
     },
     {
       "name": "att",
@@ -78,7 +79,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 758
+      "count": 751
     },
     {
       "name": "southwest",
@@ -89,7 +90,7 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 1744
+      "count": 1740
     },
     {
       "name": "sabre",
@@ -106,7 +107,7 @@
     {
       "name": "gmfinancial",
       "ok": true,
-      "count": 119
+      "count": 120
     },
     {
       "name": "usaa",
@@ -129,7 +130,7 @@
     {
       "name": "texascapital",
       "ok": true,
-      "count": 95
+      "count": 96
     }
   ]
 }
