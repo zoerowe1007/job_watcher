@@ -5357,7 +5357,7 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 813
+   "count": 811
   },
   {
    "name": "capitalone",
@@ -5424,13 +5424,14 @@
   },
   {
    "name": "southwest",
-   "ok": true,
-   "count": 84
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
   },
   {
    "name": "tenet",
    "ok": true,
-   "count": 1713
+   "count": 1704
   },
   {
    "name": "sabre",
@@ -5447,7 +5448,7 @@
   {
    "name": "gmfinancial",
    "ok": true,
-   "count": 117
+   "count": 118
   },
   {
    "name": "usaa",
@@ -5470,7 +5471,7 @@
   {
    "name": "texascapital",
    "ok": true,
-   "count": 96
+   "count": 97
   }
  ]
 }
