@@ -5357,18 +5357,17 @@
   {
    "name": "jpmorgan",
    "ok": true,
-   "count": 846
+   "count": 813
   },
   {
    "name": "capitalone",
    "ok": true,
-   "count": 1935
+   "count": 1932
   },
   {
    "name": "toyota",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+   "ok": true,
+   "count": 78
   },
   {
    "name": "att",
@@ -5421,18 +5420,17 @@
   {
    "name": "texasinstruments",
    "ok": true,
-   "count": 752
+   "count": 727
   },
   {
    "name": "southwest",
-   "ok": false,
-   "count": 0,
-   "error": "HttpError: HTTP 429 from https://swa.wd1.myworkdayjobs.com/wday/cxs/swa/External/jobs"
+   "ok": true,
+   "count": 84
   },
   {
    "name": "tenet",
    "ok": true,
-   "count": 1721
+   "count": 1713
   },
   {
    "name": "sabre",
@@ -5449,7 +5447,7 @@
   {
    "name": "gmfinancial",
    "ok": true,
-   "count": 119
+   "count": 117
   },
   {
    "name": "usaa",
