@@ -1,5 +1,5 @@
 {
-  "run_time": "2027-01-01T16:43:25Z",
+  "run_time": "2027-01-01T21:27:58Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 46,
   "open": 12194,
@@ -115,9 +115,8 @@
     },
     {
       "name": "libertymutual",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+      "ok": true,
+      "count": 9
     },
     {
       "name": "cinemark",
