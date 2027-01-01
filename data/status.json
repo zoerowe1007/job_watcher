@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-31T21:03:09Z",
+  "run_time": "2027-01-01T01:30:30Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 45,
-  "open": 12198,
-  "new_today": 13,
-  "removed_today": 121,
+  "days_with_success": 46,
+  "open": 12195,
+  "new_today": 0,
+  "removed_today": 3,
   "sources": [
     {
       "name": "fidelity",
@@ -78,7 +78,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 727
+      "count": 726
     },
     {
       "name": "southwest",
@@ -89,7 +89,7 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 1704
+      "count": 1702
     },
     {
       "name": "sabre",
@@ -99,9 +99,8 @@
     },
     {
       "name": "7eleven",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
+      "ok": true,
+      "count": 4
     },
     {
       "name": "gmfinancial",
@@ -116,9 +115,8 @@
     },
     {
       "name": "libertymutual",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
+      "ok": true,
+      "count": 9
     },
     {
       "name": "cinemark",
