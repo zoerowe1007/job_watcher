@@ -1,10 +1,10 @@
 {
-  "run_time": "2027-01-01T21:27:58Z",
+  "run_time": "2027-01-02T01:26:20Z",
   "first_run_date": "2026-11-17",
-  "days_with_success": 46,
-  "open": 12194,
+  "days_with_success": 47,
+  "open": 12178,
   "new_today": 19,
-  "removed_today": 23,
+  "removed_today": 35,
   "sources": [
     {
       "name": "fidelity",
@@ -53,9 +53,8 @@
     },
     {
       "name": "georges",
-      "ok": false,
-      "count": 0,
-      "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
+      "ok": true,
+      "count": 105
     },
     {
       "name": "pg",
@@ -115,8 +114,9 @@
     },
     {
       "name": "libertymutual",
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://lmg.wd3.myworkdayjobs.com/wday/cxs/lmg/lmg/jobs"
     },
     {
       "name": "cinemark",
