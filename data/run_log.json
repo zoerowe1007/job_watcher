@@ -5619,7 +5619,7 @@
   {
    "name": "toyota",
    "ok": true,
-   "count": 78
+   "count": 77
   },
   {
    "name": "att",
@@ -5647,8 +5647,9 @@
   },
   {
    "name": "georges",
-   "ok": true,
-   "count": 105
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
   },
   {
    "name": "pg",
@@ -5692,8 +5693,9 @@
   },
   {
    "name": "7eleven",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0,
+   "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
   },
   {
    "name": "gmfinancial",

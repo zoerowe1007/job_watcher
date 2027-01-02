@@ -1,10 +1,10 @@
 {
-  "run_time": "2027-01-02T01:26:20Z",
+  "run_time": "2027-01-02T15:21:10Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 47,
-  "open": 12178,
-  "new_today": 19,
-  "removed_today": 35,
+  "open": 12193,
+  "new_today": 0,
+  "removed_today": 1,
   "sources": [
     {
       "name": "fidelity",
@@ -25,7 +25,7 @@
     {
       "name": "toyota",
       "ok": true,
-      "count": 78
+      "count": 77
     },
     {
       "name": "att",
@@ -53,8 +53,9 @@
     },
     {
       "name": "georges",
-      "ok": true,
-      "count": 105
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://georgesinc.wd5.myworkdayjobs.com/wday/cxs/georgesinc/JoinGeorges/jobs"
     },
     {
       "name": "pg",
@@ -98,8 +99,9 @@
     },
     {
       "name": "7eleven",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "count": 0,
+      "error": "HttpError: HTTP 429 from https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/7Eleven/jobs"
     },
     {
       "name": "gmfinancial",
